@@ -299,14 +299,38 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T10:08:29+08:00",
+  "generated_at": "2026-12-23T10:24:43+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 10,
+  "total": 22,
   "categories": [
     {
       "name": "给 AI 用",
       "slug": "for-ai",
       "count": 9,
+      "latest": "2026-12-23"
+    },
+    {
+      "name": "科研工具",
+      "slug": "research-tools",
+      "count": 5,
+      "latest": "2026-12-23"
+    },
+    {
+      "name": "AI 工程",
+      "slug": "ai-engineering",
+      "count": 3,
+      "latest": "2026-12-23"
+    },
+    {
+      "name": "可视化讲解",
+      "slug": "visual-explainer",
+      "count": 2,
+      "latest": "2026-12-23"
+    },
+    {
+      "name": "教育学习",
+      "slug": "education",
+      "count": 2,
       "latest": "2026-12-23"
     },
     {
@@ -317,6 +341,318 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "figures4papers",
+      "title": "顶会论文配图脚本库",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "耶鲁博士生陈刘开源的个人论文配图 Python 脚本合集：图例发表于 Nature Machine Intelligence、ICML、NeurIPS、ECCV 等顶会顶刊，并附带可直接给 AI 编码助手使用的 scientific-figure-making Skill。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "ChenLiu-1996（陈刘）",
+        "url": "https://github.com/ChenLiu-1996/figures4papers",
+        "published_at": ""
+      },
+      "tags": [
+        "论文配图",
+        "Python",
+        "科研绘图",
+        "Agent Skill"
+      ],
+      "image": "wikis/research-tools/figures4papers/cover.jpg",
+      "image_alt": "GitHub 仓库 ChenLiu-1996/figures4papers 封面",
+      "wiki": "wikis/research-tools/figures4papers/README.md",
+      "archived_at": "2026-12-23T10:19:45+08:00",
+      "content_html": "<blockquote><p>My Python scripts to make high-quality figures for publications in top AI conferences and journals.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/ChenLiu-1996/figures4papers\" target=\"_blank\" rel=\"noopener\">ChenLiu-1996/figures4papers<\/a> · ★ 13.3k · Python · 更新于 2026-11-22 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>耶鲁大学计算机博士生 Chen Liu（陈刘）维护的论文配图脚本库，收录他发表在图灵奖级顶会与期刊（Nature Machine Intelligence、ICML、NeurIPS、ECCV 等）的论文配图 Python 源码与演示图。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>图类型<\/strong>：定量对比柱状图、构成拆解柱状图、3D 球体、雷达图、折线图、概念图、趋势图，以及部分用 Python 辅助的混合图。<\/li><li><strong>可直接调用的 Skill<\/strong>：<code>scientific-figure-making/<\/code> 内含 <code>SKILL.md<\/code> 与 <code>references/<\/code>（<code>api.md<\/code>、<code>common-patterns.md<\/code>、<code>demos.md<\/code>、<code>design-theory.md<\/code>、<code>tutorials.md<\/code>），把配色、helpers、导出规范沉淀成套。<\/li><li><strong>示例与项目<\/strong>：<code>assets/<\/code> 放演示图，<code>figure_*/<\/code> 放各论文的具体脚本与输出。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>用 Cursor、Claude Code 等打开仓库，在提示词里要求遵循 <code>scientific-figure-making/SKILL.md<\/code> 与 <code>references/design-theory.md<\/code> 生成新的绘图脚本，无需安装插件或软链。<\/li><li>也可以直接翻 <code>figure_*<\/code> 复用现成代码，顺手把参考图交给 AI 照着改。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/ChenLiu-1996/figures4papers\" target=\"_blank\" rel=\"noopener\">https://github.com/ChenLiu-1996/figures4papers<\/a><\/li><\/ul>",
+      "content_text": "My Python scripts to make high-quality figures for publications in top AI conferences and journals. 来源 ：GitHub · ChenLiu-1996/figures4papers · ★ 13.3k · Python · 更新于 2026-11-22 · 归档分类：科研工具（综述） 这是什么 耶鲁大学计算机博士生 Chen Liu（陈刘）维护的论文配图脚本库，收录他发表在图灵奖级顶会与期刊（Nature Machine Intelligence、ICML、NeurIPS、ECCV 等）的论文配图 Python 源码与演示图。 里面有什么 图类型 ：定量对比柱状图、构成拆解柱状图、3D 球体、雷达图、折线图、概念图、趋势图，以及部分用 Python 辅助的混合图。 可直接调用的 Skill ： scientific-figure-making/ 内含 SKILL.md 与 references/ （ api.md 、 common-patterns.md 、 demos.md 、 design-theory.md 、 tutorials.md ），把配色、helpers、导出规范沉淀成套。 示例与项目 ： assets/ 放演示图， figure_*/ 放各论文的具体脚本与输出。 怎么用 用 Cursor、Claude Code 等打开仓库，在提示词里要求遵循 scientific-figure-making/SKILL.md 与 references/design-theory.md 生成新的绘图脚本，无需安装插件或软链。 也可以直接翻 figure_* 复用现成代码，顺手把参考图交给 AI 照着改。 链接 GitHub： https://github.com/ChenLiu-1996/figures4papers"
+    },
+    {
+      "id": "supervisor-skills",
+      "title": "AI科研副导师技能包",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "香港科大（广州）骆昱宇团队把博导十年科研经验做成一批可调用 AI Skill，覆盖选题评估、引言与正文写作、润色、文献调研、预审稿到论文配图，从 Idea 到投稿都有方法论。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "HKUSTDial（骆昱宇团队）",
+        "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+        "published_at": ""
+      },
+      "tags": [
+        "科研写作",
+        "Agent Skill",
+        "文献调研",
+        "论文投稿"
+      ],
+      "image": "wikis/research-tools/supervisor-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 HKUSTDial/Supervisor-Skills 封面",
+      "wiki": "wikis/research-tools/supervisor-skills/README.md",
+      "archived_at": "2026-12-23T10:19:35+08:00",
+      "content_html": "<blockquote><p>将博导十年科研经验，炼化为你的 AI 副导师。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/HKUSTDial/Supervisor-Skills\" target=\"_blank\" rel=\"noopener\">HKUSTDial/Supervisor-Skills<\/a> · ★ 15.4k · 更新于 2026-11 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>香港科技大学（广州）助理教授骆昱宇团队发起的科研技能集，把博导的科研判断与方法论拆成可被 Claude Code、Cursor、Codex 等直接调用的 Skill，解决科研「最后一公里」问题。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>全流程技能<\/strong>：Idea Evaluator（5 维框架评估选题）、Vibe Research Guide、Introduction Drafter（六段式 Intro 正文）、Paper Writer（证据门控写作、引用可溯源）、Paper Polish（忠于原意润色）、Deep Research（综述级调研）、Tech / Benchmark Paper Template、Pre-Submission Reviewer（顶会审稿视角）、Figure Design Advisor 等。<\/li><li><strong>配套课程<\/strong>：handbook 系统课程，以及七个锚点技能覆盖论文全生命周期。<\/li><li><strong>原生插件<\/strong>：Ducktor（Claude Code / Codex）与 DeepSeek-Ducktor，输入 <code>/duck on<\/code> 后 Agent 边干活边解释背后的科研判断；已被豆包、百度库库 AI 集成。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>把这句话发给 AI 助手安装：「Help me install Supervisor-Skills from <a href=\"https://github.com/HKUSTDial/Supervisor-Skills\" target=\"_blank\" rel=\"noopener\">https://github.com/HKUSTDial/Supervisor-Skills<\/a> with Skills.」<\/li><li>想装插件则让 AI 按 <a href=\"https://github.com/HKUSTDial/Ducktor\" target=\"_blank\" rel=\"noopener\">https://github.com/HKUSTDial/Ducktor<\/a> 的 README 安装；也可以直接读 <code>skills/&lt;name&gt;/SKILL.md<\/code> 单个调用。<\/li><li>许可证 CC BY-NC-SA 4.0。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/HKUSTDial/Supervisor-Skills\" target=\"_blank\" rel=\"noopener\">https://github.com/HKUSTDial/Supervisor-Skills<\/a><\/li><li>插件：<a href=\"https://github.com/HKUSTDial/Ducktor\" target=\"_blank\" rel=\"noopener\">https://github.com/HKUSTDial/Ducktor<\/a><\/li><\/ul>",
+      "content_text": "将博导十年科研经验，炼化为你的 AI 副导师。 来源 ：GitHub · HKUSTDial/Supervisor-Skills · ★ 15.4k · 更新于 2026-11 · 归档分类：科研工具（综述） 这是什么 香港科技大学（广州）助理教授骆昱宇团队发起的科研技能集，把博导的科研判断与方法论拆成可被 Claude Code、Cursor、Codex 等直接调用的 Skill，解决科研「最后一公里」问题。 里面有什么 全流程技能 ：Idea Evaluator（5 维框架评估选题）、Vibe Research Guide、Introduction Drafter（六段式 Intro 正文）、Paper Writer（证据门控写作、引用可溯源）、Paper Polish（忠于原意润色）、Deep Research（综述级调研）、Tech / Benchmark Paper Template、Pre-Submission Reviewer（顶会审稿视角）、Figure Design Advisor 等。 配套课程 ：handbook 系统课程，以及七个锚点技能覆盖论文全生命周期。 原生插件 ：Ducktor（Claude Code / Codex）与 DeepSeek-Ducktor，输入 /duck on 后 Agent 边干活边解释背后的科研判断；已被豆包、百度库库 AI 集成。 怎么用 把这句话发给 AI 助手安装：「Help me install Supervisor-Skills from https://github.com/HKUSTDial/Supervisor-Skills with Skills.」 想装插件则让 AI 按 https://github.com/HKUSTDial/Ducktor 的 README 安装；也可以直接读 skills/<name>/SKILL.md 单个调用。 许可证 CC BY-NC-SA 4.0。 链接 GitHub： https://github.com/HKUSTDial/Supervisor-Skills 插件： https://github.com/HKUSTDial/Ducktor"
+    },
+    {
+      "id": "math-to-manim",
+      "title": "数学论文转动画短片",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "开源 Manim 动画管线：把数学 / 物理论文或问题变成最长约 4 分钟的 3D 动画讲解——六个规划阶段产出分镜，每个 act 由独立编码 agent 写 Manim、渲染自检并修正。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "HarleyCoops",
+        "url": "https://github.com/HarleyCoops/Math-To-Manim",
+        "published_at": ""
+      },
+      "tags": [
+        "Manim",
+        "数学动画",
+        "科普视频",
+        "多 Agent"
+      ],
+      "image": "wikis/visual-explainer/math-to-manim/cover.jpg",
+      "image_alt": "GitHub 仓库 HarleyCoops/Math-To-Manim 封面",
+      "wiki": "wikis/visual-explainer/math-to-manim/README.md",
+      "archived_at": "2026-12-23T10:19:25+08:00",
+      "content_html": "<blockquote><p>Create Epic Math and Physics Animations &amp; Study Notes From Text and Images.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/HarleyCoops/Math-To-Manim\" target=\"_blank\" rel=\"noopener\">HarleyCoops/Math-To-Manim<\/a> · ★ 3.4k · 更新于 2026-12 · 归档分类：可视化讲解（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>开源数学 / 物理动画制作工具，早期从「一句话生成 Manim 动画讲解」出圈；当前主推 Mythos 管线：读论文 → 规划分镜 → 多 act 并行写 Manim 代码 → 本机渲染合成短片，把制作周期从数天压到小时级。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>制作流程<\/strong>：6 个 planning 阶段把论文转为 scene spec；每个 act 一个 coder agent 负责写 Manim、渲染草稿、看帧自检并修正，最后本机渲染、拼接成最长约 4 分钟的 3D 成片。<\/li><li><strong>Showcase<\/strong>：仓库附 12 部成片（Rosenfeld–Vizing 反证、The abc Tower、Riemann、Hopf Fibration 等）与 <code>docs/showcase/<\/code> 拆解。<\/li><li><strong>环境依赖<\/strong>：Git、Python 3.11+、Node.js 18+、FFmpeg、LaTeX（dvisvgm）；使用 Claude 订阅登录，无需 API Key。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<pre><code>git clone --depth 1 https://github.com/HarleyCoops/Math-To-Manim.git\ncd Math-To-Manim\npython -m venv .venv &amp;&amp; source .venv/bin/activate   # Windows: .venv\\Scripts\\activate\npython -m pip install -e &quot;.[studio]&quot;\nnpm install -g @anthropic-ai/claude-code\nclaude auth login\nmath-to-manim-mythos doctor --ping<\/code><\/pre>\n<ul><li>按 README 准备 <code>brief.txt<\/code>（源文本摘要 / 引言）后运行管线；产物在 <code>runs/mythos/&lt;run-id&gt;/<\/code>：MP4、<code>01_intent.json<\/code>–<code>06_scene_spec.json<\/code>、各 act 代码、合并后的 <code>mythos_scene.py<\/code>。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/HarleyCoops/Math-To-Manim\" target=\"_blank\" rel=\"noopener\">https://github.com/HarleyCoops/Math-To-Manim<\/a><\/li><\/ul>",
+      "content_text": "Create Epic Math and Physics Animations & Study Notes From Text and Images. 来源 ：GitHub · HarleyCoops/Math-To-Manim · ★ 3.4k · 更新于 2026-12 · 归档分类：可视化讲解（综述） 这是什么 开源数学 / 物理动画制作工具，早期从「一句话生成 Manim 动画讲解」出圈；当前主推 Mythos 管线：读论文 → 规划分镜 → 多 act 并行写 Manim 代码 → 本机渲染合成短片，把制作周期从数天压到小时级。 里面有什么 制作流程 ：6 个 planning 阶段把论文转为 scene spec；每个 act 一个 coder agent 负责写 Manim、渲染草稿、看帧自检并修正，最后本机渲染、拼接成最长约 4 分钟的 3D 成片。 Showcase ：仓库附 12 部成片（Rosenfeld–Vizing 反证、The abc Tower、Riemann、Hopf Fibration 等）与 docs/showcase/ 拆解。 环境依赖 ：Git、Python 3.11+、Node.js 18+、FFmpeg、LaTeX（dvisvgm）；使用 Claude 订阅登录，无需 API Key。 怎么用 git clone --depth 1 https://github.com/HarleyCoops/Math-To-Manim.git cd Math-To-Manim python -m venv .venv && source .venv/bin/activate # Windows: .venv\\Scripts\\activate python -m pip install -e \".[studio]\" npm install -g @anthropic-ai/claude-code claude auth login math-to-manim-mythos doctor --ping 按 README 准备 brief.txt （源文本摘要 / 引言）后运行管线；产物在 runs/mythos/<run-id>/ ：MP4、 01_intent.json – 06_scene_spec.json 、各 act 代码、合并后的 mythos_scene.py 。 链接 GitHub： https://github.com/HarleyCoops/Math-To-Manim"
+    },
+    {
+      "id": "karpathy-claude-md",
+      "title": "AI编码四条铁律",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "把 Karpathy 对 LLM 写代码的观察压缩成约 65 行 CLAUDE.md：先思考再动手、简洁优先、精准手术式修改、目标驱动执行；社区流传能把编码准确率从 65% 提到 94%（无权威基准背书）。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "multica-ai（原 forrestchang）",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "CLAUDE.md",
+        "Claude Code",
+        "AI 编程",
+        "提示词"
+      ],
+      "image": "wikis/ai-engineering/karpathy-claude-md/cover.jpg",
+      "image_alt": "GitHub 仓库 multica-ai/andrej-karpathy-skills 封面",
+      "wiki": "wikis/ai-engineering/karpathy-claude-md/README.md",
+      "archived_at": "2026-12-23T10:19:15+08:00",
+      "content_html": "<blockquote><p>A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/multica-ai/andrej-karpathy-skills\" target=\"_blank\" rel=\"noopener\">multica-ai/andrej-karpathy-skills<\/a> · ★ 242.7k · 更新于 2026-12 · 归档分类：AI 工程（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>一个约 65 行的 <code>CLAUDE.md<\/code>（原 <code>forrestchang/andrej-karpathy-skills<\/code>），把 Karpathy 总结的 LLM 编程系统性失误写成四条行为准则，放进项目即可约束 Claude Code / Codex 等编码 Agent。<\/p>\n<h2>四条准则<\/h2>\n<ol><li><strong>Think Before Coding<\/strong>：先想再写。明确陈述假设，不确定就问，有歧义列出多种解释，发现更简方案主动提出，不默默选一种跑下去。<\/li><li><strong>Simplicity First<\/strong>：只写解决问题的最少代码。不做未要求的功能 / 抽象 / 配置 / 过度错误处理；200 行能写成 50 行就重写。<\/li><li><strong>Surgical Changes<\/strong>：只改必须改的。匹配现有风格，不顺手优化相邻代码或重构没坏的东西，只清理自己的改动造成的孤儿代码，每行改动都能追溯到需求。<\/li><li><strong>Goal-Driven Execution<\/strong>：先定义可验证的成功标准再编码。把「修 Bug」改写成「写复现测试 → 让测试通过 → 确认无回归」，循环直到验证通过。<\/li><\/ol>\n<h2>怎么用<\/h2>\n<ul><li>项目级：<code>curl -o CLAUDE.md https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CLAUDE.md<\/code><\/li><li>全局：复制到 <code>~/.claude/CLAUDE.md<\/code>；仓库也提供 Claude Code 插件与 Cursor 规则（<code>.cursor/rules/karpathy-guidelines.mdc<\/code>）。<\/li><li>社区流传「65% → 94% 准确率」属于经验说法，无权威基准背书。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/multica-ai/andrej-karpathy-skills\" target=\"_blank\" rel=\"noopener\">https://github.com/multica-ai/andrej-karpathy-skills<\/a><\/li><li>Karpathy 原帖：<a href=\"https://x.com/karpathy/status/2015883857489522876\" target=\"_blank\" rel=\"noopener\">https://x.com/karpathy/status/2015883857489522876<\/a><\/li><\/ul>",
+      "content_text": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. 来源 ：GitHub · multica-ai/andrej-karpathy-skills · ★ 242.7k · 更新于 2026-12 · 归档分类：AI 工程（综述） 这是什么 一个约 65 行的 CLAUDE.md （原 forrestchang/andrej-karpathy-skills ），把 Karpathy 总结的 LLM 编程系统性失误写成四条行为准则，放进项目即可约束 Claude Code / Codex 等编码 Agent。 四条准则 Think Before Coding ：先想再写。明确陈述假设，不确定就问，有歧义列出多种解释，发现更简方案主动提出，不默默选一种跑下去。 Simplicity First ：只写解决问题的最少代码。不做未要求的功能 / 抽象 / 配置 / 过度错误处理；200 行能写成 50 行就重写。 Surgical Changes ：只改必须改的。匹配现有风格，不顺手优化相邻代码或重构没坏的东西，只清理自己的改动造成的孤儿代码，每行改动都能追溯到需求。 Goal-Driven Execution ：先定义可验证的成功标准再编码。把「修 Bug」改写成「写复现测试 → 让测试通过 → 确认无回归」，循环直到验证通过。 怎么用 项目级： curl -o CLAUDE.md https://raw.githubusercontent.com/multica-ai/andrej-karpathy-skills/main/CLAUDE.md 全局：复制到 ~/.claude/CLAUDE.md ；仓库也提供 Claude Code 插件与 Cursor 规则（ .cursor/rules/karpathy-guidelines.mdc ）。 社区流传「65% → 94% 准确率」属于经验说法，无权威基准背书。 链接 GitHub： https://github.com/multica-ai/andrej-karpathy-skills Karpathy 原帖： https://x.com/karpathy/status/2015883857489522876"
+    },
+    {
+      "id": "os-taxonomy",
+      "title": "孩子先学什么知识图谱",
+      "category": "教育学习",
+      "category_slug": "education",
+      "summary": "Marble 开源的小学知识图谱：1,861 个细分知识点、4,003 条先修关系、9 个学科，对齐国家课程标准，用前置图回答「先学什么、为什么学」。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "withmarbleapp（Marble）",
+        "url": "https://github.com/withmarbleapp/os-taxonomy",
+        "published_at": ""
+      },
+      "tags": [
+        "知识图谱",
+        "小学教育",
+        "先修关系",
+        "开源课程"
+      ],
+      "image": "wikis/education/os-taxonomy/cover.jpg",
+      "image_alt": "GitHub 仓库 withmarbleapp/os-taxonomy 封面",
+      "wiki": "wikis/education/os-taxonomy/README.md",
+      "archived_at": "2026-12-23T10:19:05+08:00",
+      "content_html": "<blockquote><p>Marble Skill Taxonomy：小学阶段「孩子学什么」的开放、结构化分类。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/withmarbleapp/os-taxonomy\" target=\"_blank\" rel=\"noopener\">withmarbleapp/os-taxonomy<\/a> · ★ 7.9k · 更新于 2026-11-30 · 归档分类：教育学习（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>Marble 开源的小学知识分类体系（v1）：把小学阶段的学习内容拆成细粒度微主题，并连成先修依赖图，标注与国家课程标准的对应关系。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>规模<\/strong>：1,861 个 topics、4,003 条 prerequisite edges、9 个 subjects。<\/li><li><strong>数据与规范<\/strong>：<code>data/<\/code> 存知识点与先修关系，<code>schema/<\/code> 为准；页面可见 3D 旋转图谱。<\/li><li><strong>附加内容<\/strong>：仓库还包含 Marble player 本地应用（Electron + 语音课程 UI + 教学 runtime）及语音课程编写 Skill，附带立方体体积、白天月亮、彩虹等示例课。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>直接读取 <code>data/<\/code> + <code>schema/<\/code>，接入自己的学习路径、课程规划或辅导产品，做先修关系查询。<\/li><li>本地体验示例：<code>npm run player:install<\/code>（Node 24+）→ <code>npm run player:dev<\/code>（浏览器 <code>localhost:3235<\/code>）或 <code>npm run player:start<\/code>（桌面应用）。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/withmarbleapp/os-taxonomy\" target=\"_blank\" rel=\"noopener\">https://github.com/withmarbleapp/os-taxonomy<\/a><\/li><\/ul>",
+      "content_text": "Marble Skill Taxonomy：小学阶段「孩子学什么」的开放、结构化分类。 来源 ：GitHub · withmarbleapp/os-taxonomy · ★ 7.9k · 更新于 2026-11-30 · 归档分类：教育学习（综述） 这是什么 Marble 开源的小学知识分类体系（v1）：把小学阶段的学习内容拆成细粒度微主题，并连成先修依赖图，标注与国家课程标准的对应关系。 里面有什么 规模 ：1,861 个 topics、4,003 条 prerequisite edges、9 个 subjects。 数据与规范 ： data/ 存知识点与先修关系， schema/ 为准；页面可见 3D 旋转图谱。 附加内容 ：仓库还包含 Marble player 本地应用（Electron + 语音课程 UI + 教学 runtime）及语音课程编写 Skill，附带立方体体积、白天月亮、彩虹等示例课。 怎么用 直接读取 data/ + schema/ ，接入自己的学习路径、课程规划或辅导产品，做先修关系查询。 本地体验示例： npm run player:install （Node 24+）→ npm run player:dev （浏览器 localhost:3235 ）或 npm run player:start （桌面应用）。 链接 GitHub： https://github.com/withmarbleapp/os-taxonomy"
+    },
+    {
+      "id": "china-textbook",
+      "title": "全学段教材PDF开源库",
+      "category": "教育学习",
+      "category_slug": "education",
+      "summary": "集中开源的小学、初中、高中到大学 PDF 教材库（14 个学科，源自国家中小学智慧教育平台），应对教材被加水印倒卖、部分地区资源获取难的问题。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "TapXWorld",
+        "url": "https://github.com/TapXWorld/ChinaTextbook",
+        "published_at": ""
+      },
+      "tags": [
+        "教材",
+        "PDF",
+        "开源教育",
+        "国家中小学智慧教育平台"
+      ],
+      "image": "wikis/education/china-textbook/cover.jpg",
+      "image_alt": "GitHub 仓库 TapXWorld/ChinaTextbook 封面",
+      "wiki": "wikis/education/china-textbook/README.md",
+      "archived_at": "2026-12-23T10:18:55+08:00",
+      "content_html": "<blockquote><p>所有小初高、大学 PDF 教材。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/TapXWorld/ChinaTextbook\" target=\"_blank\" rel=\"noopener\">TapXWorld/ChinaTextbook<\/a> · ★ 86.1k · 更新于 2026-10-26 · 归档分类：教育学习（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>由 TapXWorld 维护的免费教材 PDF 汇总仓库。README 说明：国内教育网站虽有免费资源，但获取门槛仍高，有人加水印后倒卖；因此将教材集中开源，促进义务教育普及、消除地区教育差异，也方便海外华人孩子了解国内教育。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>覆盖<strong>小学到大学全学段、14 个学科<\/strong>（源自国家中小学智慧教育平台等公开资源），包含人教版等多个版本。<\/li><li>按学段 / 学科 / 版本分目录存放 PDF；README 还提供被拆分 PDF 的合并方法、重新下载方式与教材捐献入口。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>在仓库按目录查找并下载所需教材 PDF；国内可克隆 / 镜像拉取整个仓库。<\/li><li>仅建议用于个人学习与教学，教材版权归原出版方。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/TapXWorld/ChinaTextbook\" target=\"_blank\" rel=\"noopener\">https://github.com/TapXWorld/ChinaTextbook<\/a><\/li><\/ul>",
+      "content_text": "所有小初高、大学 PDF 教材。 来源 ：GitHub · TapXWorld/ChinaTextbook · ★ 86.1k · 更新于 2026-10-26 · 归档分类：教育学习（综述） 这是什么 由 TapXWorld 维护的免费教材 PDF 汇总仓库。README 说明：国内教育网站虽有免费资源，但获取门槛仍高，有人加水印后倒卖；因此将教材集中开源，促进义务教育普及、消除地区教育差异，也方便海外华人孩子了解国内教育。 里面有什么 覆盖 小学到大学全学段、14 个学科 （源自国家中小学智慧教育平台等公开资源），包含人教版等多个版本。 按学段 / 学科 / 版本分目录存放 PDF；README 还提供被拆分 PDF 的合并方法、重新下载方式与教材捐献入口。 怎么用 在仓库按目录查找并下载所需教材 PDF；国内可克隆 / 镜像拉取整个仓库。 仅建议用于个人学习与教学，教材版权归原出版方。 链接 GitHub： https://github.com/TapXWorld/ChinaTextbook"
+    },
+    {
+      "id": "scientific-agent-skills",
+      "title": "科研Agent技能大全",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "K-Dense 开源科研 Agent 技能库：177 个已验证 Skill、覆盖 100+ 科学数据库，MIT 许可，支持 Claude Code、Cursor、Codex、Gemini CLI 等，号称被 250,000+ 科学家使用。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "K-Dense-AI",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "科研 Agent",
+        "Agent Skills",
+        "科学数据库",
+        "MIT"
+      ],
+      "image": "wikis/research-tools/scientific-agent-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 K-Dense-AI/scientific-agent-skills 封面",
+      "wiki": "wikis/research-tools/scientific-agent-skills/README.md",
+      "archived_at": "2026-12-23T10:18:45+08:00",
+      "content_html": "<blockquote><p>Turn any AI agent into an AI Scientist.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/K-Dense-AI/scientific-agent-skills\" target=\"_blank\" rel=\"noopener\">K-Dense-AI/scientific-agent-skills<\/a> · ★ 61.4k · Python · 更新于 2026-12-21 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>K-Dense 维护的科研 Agent Skills 库（前身 Claude Scientific Skills），基于开放 Agent Skills 标准，不绑定单一模型宿主，让通用编码 Agent 具备科研工作流能力。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>规模<\/strong>：177 个可直接调用的 Skill，覆盖 100+ 科学数据库；每个 Skill 经过安全扫描与自动测试。<\/li><li><strong>领域<\/strong>：生物信息、化学、医学、数据分析、文献检索、科学写作与图表等。<\/li><li><strong>兼容<\/strong>：Claude Code、Claude Cowork、Codex、Gemini CLI、Google Antigravity、Cursor 等；论文 arXiv:2609.00065，MIT 许可，v2.72.0。<\/li><li><strong>桌面版<\/strong>：K-Dense BYOK，自带 API Key、40+ 模型与本地研究工作区。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>一行安装：<code>npx skills add K-Dense-AI/scientific-agent-skills<\/code><\/li><li>用 GitHub CLI：<code>gh skill install K-Dense-AI/scientific-agent-skills [skill名] --agent claude-code|cursor|codex|gemini<\/code><\/li><li>安装后在 Agent 里按任务调用对应 Skill 即可（如生信分析、数据库检索、论文写作）。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/K-Dense-AI/scientific-agent-skills\" target=\"_blank\" rel=\"noopener\">https://github.com/K-Dense-AI/scientific-agent-skills<\/a><\/li><li>论文：<a href=\"https://arxiv.org/abs/2609.00065\" target=\"_blank\" rel=\"noopener\">https://arxiv.org/abs/2609.00065<\/a><\/li><\/ul>",
+      "content_text": "Turn any AI agent into an AI Scientist. 来源 ：GitHub · K-Dense-AI/scientific-agent-skills · ★ 61.4k · Python · 更新于 2026-12-21 · 归档分类：科研工具（综述） 这是什么 K-Dense 维护的科研 Agent Skills 库（前身 Claude Scientific Skills），基于开放 Agent Skills 标准，不绑定单一模型宿主，让通用编码 Agent 具备科研工作流能力。 里面有什么 规模 ：177 个可直接调用的 Skill，覆盖 100+ 科学数据库；每个 Skill 经过安全扫描与自动测试。 领域 ：生物信息、化学、医学、数据分析、文献检索、科学写作与图表等。 兼容 ：Claude Code、Claude Cowork、Codex、Gemini CLI、Google Antigravity、Cursor 等；论文 arXiv:2609.00065，MIT 许可，v2.72.0。 桌面版 ：K-Dense BYOK，自带 API Key、40+ 模型与本地研究工作区。 怎么用 一行安装： npx skills add K-Dense-AI/scientific-agent-skills 用 GitHub CLI： gh skill install K-Dense-AI/scientific-agent-skills [skill名] --agent claude-code|cursor|codex|gemini 安装后在 Agent 里按任务调用对应 Skill 即可（如生信分析、数据库检索、论文写作）。 链接 GitHub： https://github.com/K-Dense-AI/scientific-agent-skills 论文： https://arxiv.org/abs/2609.00065"
+    },
+    {
+      "id": "anatomy",
+      "title": "概念具象化成可交互图",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "一个 Claude Skill：把抽象概念做成真实可运转的等距插画——用几十个带阴影的小零件拼成机械、锁具、绘图仪或物理装置，输出 SVG / WebGL / 3D 并随鼠标与键盘互动。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "wheresryan22",
+        "url": "https://github.com/wheresryan22/anatomy",
+        "published_at": ""
+      },
+      "tags": [
+        "可视化",
+        "交互图解",
+        "SVG",
+        "物理实验"
+      ],
+      "image": "wikis/visual-explainer/anatomy/cover.jpg",
+      "image_alt": "GitHub 仓库 wheresryan22/anatomy 封面",
+      "wiki": "wikis/visual-explainer/anatomy/README.md",
+      "archived_at": "2026-12-23T10:18:35+08:00",
+      "content_html": "<blockquote><p>A Claude skill that explains an idea by building it as a real, working object.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/wheresryan22/anatomy\" target=\"_blank\" rel=\"noopener\">wheresryan22/anatomy<\/a> · ★ 32.7k · JavaScript · 更新于 2026-10-18 · 归档分类：可视化讲解（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>一个把抽象概念「造出来」讲清楚的 Agent Skill：让 Claude 把技术或物理概念设计成一台真实可运转的装置，用带阴影的等距小零件拼装，并配标题、提示与实时读数。除 Claude Code 外也支持 Antigravity、OpenCode、Codex、MiniMax Code。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>表现力<\/strong>：每个图由几十个小零件组成，鼠标悬停可拆解、键盘可操控，自动逐关节放大自检；输出 SVG、WebGL 或 3D。<\/li><li><strong>示例<\/strong>：<code>raptor-engine<\/code>（可拆为 11 个总成的发动机，含管线不穿透审计）、<code>ripple-tank<\/code>（SVG + 两层 WebGL 的水波 / 焦散物理装置）、<code>turning-dial<\/code>（3D，约 90 个零件实时重投影）、<code>dial-indicator<\/code>（约 300 行最小示例）。<\/li><li><strong>零依赖<\/strong>：只用 Node 内置模块，无需 API Key，也无需 <code>npm install<\/code>。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<pre><code>npx skills add wheresryan22/anatomy -g<\/code><\/pre>\n<ul><li>安装时选择目标 agent（也可加 <code>-a claude-code<\/code> 等跳过提问）。<\/li><li>在 Claude Code 里输入：<code>/anatomy explain how a token bucket rate limiter works, interactive<\/code>；Codex 里用 <code>$anatomy<\/code>，其他 agent 同类调用。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/wheresryan22/anatomy\" target=\"_blank\" rel=\"noopener\">https://github.com/wheresryan22/anatomy<\/a><\/li><\/ul>",
+      "content_text": "A Claude skill that explains an idea by building it as a real, working object. 来源 ：GitHub · wheresryan22/anatomy · ★ 32.7k · JavaScript · 更新于 2026-10-18 · 归档分类：可视化讲解（综述） 这是什么 一个把抽象概念「造出来」讲清楚的 Agent Skill：让 Claude 把技术或物理概念设计成一台真实可运转的装置，用带阴影的等距小零件拼装，并配标题、提示与实时读数。除 Claude Code 外也支持 Antigravity、OpenCode、Codex、MiniMax Code。 里面有什么 表现力 ：每个图由几十个小零件组成，鼠标悬停可拆解、键盘可操控，自动逐关节放大自检；输出 SVG、WebGL 或 3D。 示例 ： raptor-engine （可拆为 11 个总成的发动机，含管线不穿透审计）、 ripple-tank （SVG + 两层 WebGL 的水波 / 焦散物理装置）、 turning-dial （3D，约 90 个零件实时重投影）、 dial-indicator （约 300 行最小示例）。 零依赖 ：只用 Node 内置模块，无需 API Key，也无需 npm install 。 怎么用 npx skills add wheresryan22/anatomy -g 安装时选择目标 agent（也可加 -a claude-code 等跳过提问）。 在 Claude Code 里输入： /anatomy explain how a token bucket rate limiter works, interactive ；Codex 里用 $anatomy ，其他 agent 同类调用。 链接 GitHub： https://github.com/wheresryan22/anatomy"
+    },
+    {
+      "id": "agency-agents",
+      "title": "专家级Agent角色库",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "MIT 开源的超级 AI 角色提示词库 The Agency：140+ 个专家级 Agent 角色，横跨工程、设计、营销、销售、产品、测试、安全、金融、医疗、学术等 18 个部门，每个角色都有性格、流程和交付标准。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "msitarzewski",
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "published_at": ""
+      },
+      "tags": [
+        "Agent 角色",
+        "提示词库",
+        "多 Agent",
+        "MIT"
+      ],
+      "image": "wikis/ai-engineering/agency-agents/cover.jpg",
+      "image_alt": "GitHub 仓库 msitarzewski/agency-agents 封面",
+      "wiki": "wikis/ai-engineering/agency-agents/README.md",
+      "archived_at": "2026-12-23T10:18:25+08:00",
+      "content_html": "<blockquote><p>A complete AI agency at your fingertips.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/msitarzewski/agency-agents\" target=\"_blank\" rel=\"noopener\">msitarzewski/agency-agents<\/a> · ★ 177.4k · 更新于 2026-12-22 · 归档分类：AI 工程（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>The Agency：一套按部门组织的专家级 Agent 人设与工作流库，每个角色都是独立、可安装的 Markdown 文件，带有鲜明性格、专业流程和可衡量的交付物。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>规模<\/strong>：140+ 个角色，18 个部门（Engineering、Design、Paid Media、Sales、Marketing、Product、Project Management、Testing、Security、Support、Spatial Computing、Specialized、Finance、Game Development、Academic、GIS、Healthcare、Research）。<\/li><li><strong>每个角色包含<\/strong>：Identity &amp; personality、Core mission &amp; workflows、Technical deliverables（含代码示例）、Success metrics 与沟通风格。<\/li><li><strong>多种用法<\/strong>：桌面 App 一键安装（macOS / Linux / Windows）；脚本安装到 Claude Code、Cursor、Codex、Gemini CLI、OpenCode、Qwen 等；也可逐个文件当参考手动改写。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>最省事：下载 Agency Agents 桌面 App（<a href=\"https://agencyagents.app），或\" target=\"_blank\" rel=\"noopener\">https://agencyagents.app），或<\/a> macOS 执行 <code>brew install --cask msitarzewski/agency-agents/agency-agents<\/code>。<\/li><li>命令行：<code>./scripts/install.sh --tool claude-code<\/code>；只想装部分可加 <code>--division engineering,security<\/code>；或手动复制 <code>engineering/*.md<\/code> 到 <code>~/.claude/agents/<\/code>。<\/li><li>在 Claude Code 里直接说「Activate Frontend Developer mode」即可召唤对应角色。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/msitarzewski/agency-agents\" target=\"_blank\" rel=\"noopener\">https://github.com/msitarzewski/agency-agents<\/a><\/li><li>桌面 App：<a href=\"https://agencyagents.app\" target=\"_blank\" rel=\"noopener\">https://agencyagents.app<\/a><\/li><\/ul>",
+      "content_text": "A complete AI agency at your fingertips. 来源 ：GitHub · msitarzewski/agency-agents · ★ 177.4k · 更新于 2026-12-22 · 归档分类：AI 工程（综述） 这是什么 The Agency：一套按部门组织的专家级 Agent 人设与工作流库，每个角色都是独立、可安装的 Markdown 文件，带有鲜明性格、专业流程和可衡量的交付物。 里面有什么 规模 ：140+ 个角色，18 个部门（Engineering、Design、Paid Media、Sales、Marketing、Product、Project Management、Testing、Security、Support、Spatial Computing、Specialized、Finance、Game Development、Academic、GIS、Healthcare、Research）。 每个角色包含 ：Identity & personality、Core mission & workflows、Technical deliverables（含代码示例）、Success metrics 与沟通风格。 多种用法 ：桌面 App 一键安装（macOS / Linux / Windows）；脚本安装到 Claude Code、Cursor、Codex、Gemini CLI、OpenCode、Qwen 等；也可逐个文件当参考手动改写。 怎么用 最省事：下载 Agency Agents 桌面 App（ https://agencyagents.app），或 macOS 执行 brew install --cask msitarzewski/agency-agents/agency-agents 。 命令行： ./scripts/install.sh --tool claude-code ；只想装部分可加 --division engineering,security ；或手动复制 engineering/*.md 到 ~/.claude/agents/ 。 在 Claude Code 里直接说「Activate Frontend Developer mode」即可召唤对应角色。 链接 GitHub： https://github.com/msitarzewski/agency-agents 桌面 App： https://agencyagents.app"
+    },
+    {
+      "id": "agent-memory-design",
+      "title": "Agent长期记忆设计九章",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "一份长推：如果自己开发 Agent，长期记忆系统该怎么设计——拆成记忆准入、分层记忆、双路径写入、主动检索、后台整合、时序与遗忘、隔离治理、程序性记忆、存储架构九个部分。",
+      "capture": "copy",
+      "source": {
+        "platform": "X",
+        "author": "meow meow2149 (@meow2149)",
+        "url": "https://x.com/meow2149/status/2126748351265968611",
+        "published_at": "2026-11-29T02:41:34+08:00"
+      },
+      "tags": [
+        "Agent",
+        "长期记忆",
+        "Memory Subsystem",
+        "架构设计"
+      ],
+      "image": "wikis/ai-engineering/agent-memory-design/cover.jpg",
+      "image_alt": "Agent 长期记忆系统 Harness Memory Subsystem 九部分结构图",
+      "wiki": "wikis/ai-engineering/agent-memory-design/README.md",
+      "archived_at": "2026-12-23T10:18:15+08:00",
+      "content_html": "<blockquote><p>如果自己开发一款 Agent，长期记忆系统应该怎么设计？<\/p><\/blockquote>\n<p><strong>来源<\/strong>：X · <a href=\"https://x.com/meow2149/status/2126748351265968611\" target=\"_blank\" rel=\"noopener\">@meow2149<\/a> · 2026-11-29 · 归档分类：AI 工程（原文复制）<\/p>\n<h2>原文<\/h2>\n<p>最近研究了 Codex、Claude Code、OpenClaw、Hermes Agent 等产品的记忆机制，也参考了一些 Agent Memory 领域的研究。<\/p>\n<p>如果让我来设计，我会在 Harness 中构建一套独立的记忆子系统（Memory Subsystem），主要包含以下九个部分。<\/p>\n<h2>1. 记忆准入（Memory Admission）<\/h2>\n<p>采用 LLM + Structured Output，从经过授权的历史会话和任务执行记录中提取用户偏好、历史决策、领域知识和执行经验。<\/p>\n<p>根据长期价值、适用范围和证据质量筛选记忆，区分用户明确陈述、外部观察和模型推断。未经验证的推断仅作为候选记忆，不直接当作已确认事实使用。<\/p>\n<p>每条记忆都会保留原始来源和来源类别。在数据采集阶段过滤不应留存的敏感信息，并将历史记录的留存授权与跨会话记忆的用途授权分开管理。<\/p>\n<h2>2. 分层记忆（Hierarchical Memory）<\/h2>\n<p>采用三级记忆结构：<\/p>\n<ul><li>L0：核心记忆与导航索引。<\/li><li>L1：结构化事实、领域知识与任务经验。<\/li><li>L2：原始会话、工具调用及执行记录。<\/li><\/ul>\n<p>结合渐进式披露（Progressive Disclosure），新会话默认加载经过权限过滤的 L0，L1 按需检索，L2 则用于回溯有权访问的原始证据。<\/p>\n<p>为核心记忆设置固定的 Token 预算，避免常驻上下文随记忆总量持续膨胀。<\/p>\n<p>记忆层级决定信息的加载方式，并不代表信息的可信度。<\/p>\n<h2>3. 双路径写入（Dual-path Writing）<\/h2>\n<p>用户明确要求保存、更正或删除记忆时，同步提交变更；获得跨会话记忆用途授权的普通会话，则由后台 Worker 异步提取。<\/p>\n<p>每条记忆包含 ID、内容、来源、作用域、版本、状态等字段。<\/p>\n<p>通过事务、幂等键和乐观锁处理重复提交与并发更新。根据主体、属性、适用条件及有效时间识别事实冲突，结合来源和证据进行裁决，无法裁决时保留争议状态。<\/p>\n<p>借鉴 Hermes Agent 的 Frozen Snapshot 机制，将记忆持久化与 Prompt 更新分离，在会话内尽量保持核心记忆所在提示词前缀的稳定，便于复用 Prompt Cache。关键更正通过增量上下文同步，必要时重建快照。<\/p>\n<p>同步提交后，后续读取会开启新的数据库读事务来获取最新记录。全文和向量索引采用最终一致性（Eventual Consistency），新记忆可能延迟出现在搜索结果中，但过时版本不能再作为当前事实返回。<\/p>\n<h2>4. 主动记忆检索（Active Memory Retrieval）<\/h2>\n<p>采用混合检索（Hybrid Retrieval），结合 BM25 全文检索与 Embedding 向量相似度检索，通过 RRF（Reciprocal Rank Fusion）融合两路排序结果。结构化字段则通过数据库索引进行精确查找。<\/p>\n<p>先根据权威数据源中的当前权限、作用域及用途授权圈定候选范围，让这些约束直接参与各路 Top-K 召回，而不是依赖可能滞后的索引权限字段，或在全库检索后再做过滤。<\/p>\n<p>向 Agent 暴露三个记忆工具：<\/p>\n<ul><li>memory_search：检索相关记忆。<\/li><li>memory_read：读取指定记忆的详细内容。<\/li><li>session_search：检索历史会话及原始证据。<\/li><\/ul>\n<p>让 Agent 根据当前任务自主发起检索，支持多轮查询和证据回溯，并设置检索预算。<\/p>\n<p>检索相关性与记忆可信度分开评估。召回结果还需结合适用条件、目标时间、证据质量和版本状态，来判断是否适用于当前任务。<\/p>\n<h2>5. 后台记忆整合（Dreaming）<\/h2>\n<p>借鉴 Sleep-time Compute 的思想，引入独立的 Memory Worker，异步整理跨会话记忆。<\/p>\n<p>主要负责四类任务：<\/p>\n<ul><li>Consolidation：合并重复记忆，整理关联知识。<\/li><li>Reflection：回溯原始证据，修正错误归纳。<\/li><li>Promotion：将稳定、证据充分且需要频繁使用的记忆纳入核心层。<\/li><li>Demotion：将不再适合常驻上下文的记忆移出核心层，保留按需检索能力。<\/li><\/ul>\n<p>采用持久化任务队列和增量游标处理新增及变更数据，按需回溯关联记忆，避免反复扫描全部历史记录。<\/p>\n<p>记忆变更与对应的后台任务在同一事务中提交，通过任务重试、幂等处理和可恢复的增量游标，确保即便进程异常退出，已提交的变更仍能被 Worker 重新处理。<\/p>\n<p>记忆晋升以证据支持和复用需求为依据，而不是单纯依赖召回次数。整合后的记忆仍保留原始来源及派生关系。<\/p>\n<p>通过来源追踪（Provenance Tracking）识别同源证据，防止因召回反馈环（Recall Feedback Loop），导致同一条记忆在反复提取和整合中被误判为获得了新的独立证据。<\/p>\n<h2>6. 时序记忆与遗忘（Temporal Memory &amp; Forgetting）<\/h2>\n<p>对于随时间变化的事实，参考 Zep / Graphiti 的双时态模型（Bitemporal Model）。<\/p>\n<ul><li>Valid Time：事实在现实中的有效时间区间。<\/li><li>Transaction Time：事实版本从被系统记录到被替代或撤回的时间区间。<\/li><\/ul>\n<p>通过版本及 supersedes 关系维护事实演进，支持查询当前事实、历史事实，以及系统在过去某个时间点所掌握的信息。<\/p>\n<p>事实版本按查询指定的时间点来选择，但访问权限、用途授权和删除状态始终以当前读取时的有效状态为准。<\/p>\n<p>引入权重衰减（Decay）和事实失效（Invalidation）机制，分别处理记忆检索优先级和事实有效性的变化。<\/p>\n<p>记忆删除采用 Tombstone 机制，先同步标记删除，阻断后续读取与上下文注入，再异步清理记忆内容、关联摘要、索引、缓存及其他派生数据。<\/p>\n<p>删除约束不仅关联记忆 ID，还需要覆盖被排除的原始证据片段及其派生关系。<\/p>\n<p>后台任务在提取和提交阶段均需校验删除状态及当前授权，最终校验与写入在同一事务中完成，防止删除前启动的旧任务，在删除后将同一条记忆以新 ID 重新写回。<\/p>\n<h2>7. 记忆隔离与安全治理（Memory Scoping &amp; Governance）<\/h2>\n<p>按照 User、Agent、Project、Team 四个维度组织记忆，通过组合式访问控制实现不同作用域之间的共享与隔离。<\/p>\n<p>由 Harness 统一执行记忆写入、检索、上下文注入、后台整理及派生数据访问的权限和用途授权检查。<\/p>\n<p>删除或撤权时，同步让受影响的上下文快照与文件视图失效，并在下一次模型调用前重建上下文，剔除历史消息和工具返回中的受限记忆。<\/p>\n<p>将事实可信度与指令执行权限分离。派生记忆继承原始来源类别及权限约束，未经用户确认的外部陈述不能直接转化为用户偏好，记忆内容也不能自行提升指令权限。<\/p>\n<p>通过来源校验、结构化提取及受控写入，降低 Prompt Injection 通过记忆提取、后台整合和跨会话召回，演变为持久化记忆污染（Persistent Memory Poisoning）的风险。<\/p>\n<h2>8. 程序性记忆（Procedural Memory）<\/h2>\n<p>通过 Reflection，将经过实际验证、具备稳定复用价值的任务执行经验提炼为可审查的 Skills。<\/p>\n<p>按照 Agent Skills 规范组织 SKILL.md，以及按需附带的脚本和参考资源，明确适用环境、前置条件、操作流程、验证方式及成功判据。<\/p>\n<p>通过 Git 管理经过审查、不含私人记忆和敏感信息的 Skill 文件及版本历史；同时由 SQLite 统一维护 Skill 的生效版本、启用状态、作用域和授权信息。<\/p>\n<p>Harness 根据 SQLite 中记录的生效版本，通过渐进式披露（Progressive Disclosure）按需加载 Skills。Git 中的文件变更不会直接改变 Agent 当前使用的 Skill 版本。<\/p>\n<h2>9. 存储架构（Storage Architecture）<\/h2>\n<p>采用本地优先（Local-first）的统一存储架构。<\/p>\n<ul><li>SQLite：记忆记录、权限及生效状态的唯一权威数据源（Single Source of Truth）。<\/li><li>Markdown：核心记忆及详细知识的可重建视图。<\/li><li>FTS5：支持 BM25 排序的全文检索。<\/li><li>sqlite-vec：向量存储与相似度检索。<\/li><li>RRF：融合全文与向量检索的排序结果。<\/li><li>SQLite-backed Task Queue：后台任务调度、增量处理及失败重试。<\/li><li>Git：Skill 文件及版本历史管理。<\/li><\/ul>\n<p>所有记忆记录及生效状态的变更统一提交至 SQLite，Markdown 和检索索引作为派生视图异步更新。<\/p>\n<p>所有派生视图都通过受控访问层读取。返回结果前，会按查询时点校验事实版本，并结合最新数据库状态核对删除标记和访问授权。<\/p>\n<p>派生视图允许最终一致，但删除、撤权及用途授权变更提交后，必须在后续的新读取中立即生效，避免复用过时的数据库读事务或上下文快照。<\/p>\n<p>在这套本地优先的架构中，记忆存储、全文检索、向量检索和持久化任务队列均基于 SQLite，由 Harness 统一管理记忆生命周期，无需额外部署独立的向量数据库、搜索引擎或消息队列服务。<\/p>",
+      "content_text": "如果自己开发一款 Agent，长期记忆系统应该怎么设计？ 来源 ：X · @meow2149 · 2026-11-29 · 归档分类：AI 工程（原文复制） 原文 最近研究了 Codex、Claude Code、OpenClaw、Hermes Agent 等产品的记忆机制，也参考了一些 Agent Memory 领域的研究。 如果让我来设计，我会在 Harness 中构建一套独立的记忆子系统（Memory Subsystem），主要包含以下九个部分。 1. 记忆准入（Memory Admission） 采用 LLM + Structured Output，从经过授权的历史会话和任务执行记录中提取用户偏好、历史决策、领域知识和执行经验。 根据长期价值、适用范围和证据质量筛选记忆，区分用户明确陈述、外部观察和模型推断。未经验证的推断仅作为候选记忆，不直接当作已确认事实使用。 每条记忆都会保留原始来源和来源类别。在数据采集阶段过滤不应留存的敏感信息，并将历史记录的留存授权与跨会话记忆的用途授权分开管理。 2. 分层记忆（Hierarchical Memory） 采用三级记忆结构： L0：核心记忆与导航索引。 L1：结构化事实、领域知识与任务经验。 L2：原始会话、工具调用及执行记录。 结合渐进式披露（Progressive Disclosure），新会话默认加载经过权限过滤的 L0，L1 按需检索，L2 则用于回溯有权访问的原始证据。 为核心记忆设置固定的 Token 预算，避免常驻上下文随记忆总量持续膨胀。 记忆层级决定信息的加载方式，并不代表信息的可信度。 3. 双路径写入（Dual-path Writing） 用户明确要求保存、更正或删除记忆时，同步提交变更；获得跨会话记忆用途授权的普通会话，则由后台 Worker 异步提取。 每条记忆包含 ID、内容、来源、作用域、版本、状态等字段。 通过事务、幂等键和乐观锁处理重复提交与并发更新。根据主体、属性、适用条件及有效时间识别事实冲突，结合来源和证据进行裁决，无法裁决时保留争议状态。 借鉴 Hermes Agent 的 Frozen Snapshot 机制，将记忆持久化与 Prompt 更新分离，在会话内尽量保持核心记忆所在提示词前缀的稳定，便于复用 Prompt Cache。关键更正通过增量上下文同步，必要时重建快照。 同步提交后，后续读取会开启新的数据库读事务来获取最新记录。全文和向量索引采用最终一致性（Eventual Consistency），新记忆可能延迟出现在搜索结果中，但过时版本不能再作为当前事实返回。 4. 主动记忆检索（Active Memory Retrieval） 采用混合检索（Hybrid Retrieval），结合 BM25 全文检索与 Embedding 向量相似度检索，通过 RRF（Reciprocal Rank Fusion）融合两路排序结果。结构化字段则通过数据库索引进行精确查找。 先根据权威数据源中的当前权限、作用域及用途授权圈定候选范围，让这些约束直接参与各路 Top-K 召回，而不是依赖可能滞后的索引权限字段，或在全库检索后再做过滤。 向 Agent 暴露三个记忆工具： memory_search：检索相关记忆。 memory_read：读取指定记忆的详细内容。 session_search：检索历史会话及原始证据。 让 Agent 根据当前任务自主发起检索，支持多轮查询和证据回溯，并设置检索预算。 检索相关性与记忆可信度分开评估。召回结果还需结合适用条件、目标时间、证据质量和版本状态，来判断是否适用于当前任务。 5. 后台记忆整合（Dreaming） 借鉴 Sleep-time Compute 的思想，引入独立的 Memory Worker，异步整理跨会话记忆。 主要负责四类任务： Consolidation：合并重复记忆，整理关联知识。 Reflection：回溯原始证据，修正错误归纳。 Promotion：将稳定、证据充分且需要频繁使用的记忆纳入核心层。 Demotion：将不再适合常驻上下文的记忆移出核心层，保留按需检索能力。 采用持久化任务队列和增量游标处理新增及变更数据，按需回溯关联记忆，避免反复扫描全部历史记录。 记忆变更与对应的后台任务在同一事务中提交，通过任务重试、幂等处理和可恢复的增量游标，确保即便进程异常退出，已提交的变更仍能被 Worker 重新处理。 记忆晋升以证据支持和复用需求为依据，而不是单纯依赖召回次数。整合后的记忆仍保留原始来源及派生关系。 通过来源追踪（Provenance Tracking）识别同源证据，防止因召回反馈环（Recall Feedback Loop），导致同一条记忆在反复提取和整合中被误判为获得了新的独立证据。 6. 时序记忆与遗忘（Temporal Memory & Forgetting） 对于随时间变化的事实，参考 Zep / Graphiti 的双时态模型（Bitemporal Model）。 Valid Time：事实在现实中的有效时间区间。 Transaction Time：事实版本从被系统记录到被替代或撤回的时间区间。 通过版本及 supersedes 关系维护事实演进，支持查询当前事实、历史事实，以及系统在过去某个时间点所掌握的信息。 事实版本按查询指定的时间点来选择，但访问权限、用途授权和删除状态始终以当前读取时的有效状态为准。 引入权重衰减（Decay）和事实失效（Invalidation）机制，分别处理记忆检索优先级和事实有效性的变化。 记忆删除采用 Tombstone 机制，先同步标记删除，阻断后续读取与上下文注入，再异步清理记忆内容、关联摘要、索引、缓存及其他派生数据。 删除约束不仅关联记忆 ID，还需要覆盖被排除的原始证据片段及其派生关系。 后台任务在提取和提交阶段均需校验删除状态及当前授权，最终校验与写入在同一事务中完成，防止删除前启动的旧任务，在删除后将同一条记忆以新 ID 重新写回。 7. 记忆隔离与安全治理（Memory Scoping & Governance） 按照 User、Agent、Project、Team 四个维度组织记忆，通过组合式访问控制实现不同作用域之间的共享与隔离。 由 Harness 统一执行记忆写入、检索、上下文注入、后台整理及派生数据访问的权限和用途授权检查。 删除或撤权时，同步让受影响的上下文快照与文件视图失效，并在下一次模型调用前重建上下文，剔除历史消息和工具返回中的受限记忆。 将事实可信度与指令执行权限分离。派生记忆继承原始来源类别及权限约束，未经用户确认的外部陈述不能直接转化为用户偏好，记忆内容也不能自行提升指令权限。 通过来源校验、结构化提取及受控写入，降低 Prompt Injection 通过记忆提取、后台整合和跨会话召回，演变为持久化记忆污染（Persistent Memory Poisoning）的风险。 8. 程序性记忆（Procedural Memory） 通过 Reflection，将经过实际验证、具备稳定复用价值的任务执行经验提炼为可审查的 Skills。 按照 Agent Skills 规范组织 SKILL.md，以及按需附带的脚本和参考资源，明确适用环境、前置条件、操作流程、验证方式及成功判据。 通过 Git 管理经过审查、不含私人记忆和敏感信息的 Skill 文件及版本历史；同时由 SQLite 统一维护 Skill 的生效版本、启用状态、作用域和授权信息。 Harness 根据 SQLite 中记录的生效版本，通过渐进式披露（Progressive Disclosure）按需加载 Skills。Git 中的文件变更不会直接改变 Agent 当前使用的 Skill 版本。 9. 存储架构（Storage Architecture） 采用本地优先（Local-first）的统一存储架构。 SQLite：记忆记录、权限及生效状态的唯一权威数据源（Single Source of Truth）。 Markdown：核心记忆及详细知识的可重建视图。 FTS5：支持 BM25 排序的全文检索。 sqlite-vec：向量存储与相似度检索。 RRF：融合全文与向量检索的排序结果。 SQLite-backed Task Queue：后台任务调度、增量处理及失败重试。 Git：Skill 文件及版本历史管理。 所有记忆记录及生效状态的变更统一提交至 SQLite，Markdown 和检索索引作为派生视图异步更新。 所有派生视图都通过受控访问层读取。返回结果前，会按查询时点校验事实版本，并结合最新数据库状态核对删除标记和访问授权。 派生视图允许最终一致，但删除、撤权及用途授权变更提交后，必须在后续的新读取中立即生效，避免复用过时的数据库读事务或上下文快照。 在这套本地优先的架构中，记忆存储、全文检索、向量检索和持久化任务队列均基于 SQLite，由 Harness 统一管理记忆生命周期，无需额外部署独立的向量数据库、搜索引擎或消息队列服务。"
+    },
+    {
+      "id": "deeppapernote",
+      "title": "论文精读笔记生成器",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "MIT 开源的 Agent Skill：把一篇复杂论文读成可长期复用的 Obsidian 精读笔记——按 10 种论文类型匹配领域评审规范，提取图表公式贴到对应段落，并自动链接库内相关论文。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "917Dhj",
+        "url": "https://github.com/917Dhj/DeepPaperNote",
+        "published_at": ""
+      },
+      "tags": [
+        "论文精读",
+        "Obsidian",
+        "Agent Skill",
+        "科研写作"
+      ],
+      "image": "wikis/research-tools/deeppapernote/cover.jpg",
+      "image_alt": "GitHub 仓库 917Dhj/DeepPaperNote 封面",
+      "wiki": "wikis/research-tools/deeppapernote/README.md",
+      "archived_at": "2026-12-23T10:18:05+08:00",
+      "content_html": "<blockquote><p>Turn one complex paper into an Obsidian note you will actually want to keep.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/917Dhj/DeepPaperNote\" target=\"_blank\" rel=\"noopener\">917Dhj/DeepPaperNote<\/a> · ★ 1.6k · Python · 更新于 2026-12-19 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>可在 Claude Code、Codex、Antigravity 等支持 Skills 的 Agent 中运行的论文精读 Skill：给标题、DOI、arXiv ID 或 PDF，它会读全文、生成图文并茂的深读笔记，存入 Obsidian vault 并链接到已读论文。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>分类型精读<\/strong>：10 种论文类型各有一套读法与笔记结构，依据 50+ 评审指南 / 报告规范（如 NeurIPS 评审标准、CONSORT），在 34 篇真实论文上测试。<\/li><li><strong>可溯源<\/strong>：结论回指原文，数字直接来自正文与表格；图表从 PDF 裁剪后放到对应段落，关键公式在 Obsidian 渲染；原文未报告的内容会明说而不编造。<\/li><li><strong>质量门<\/strong>：保存前经过独立审查与严格质检；笔记自动归入既有领域文件夹、与库内相关论文互链，并结合你记录的研究方向写 Takeaways。<\/li><li><strong>版本<\/strong>：v3.0.0，MIT 许可。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>Claude Code：<code>claude plugin marketplace add 917Dhj/DeepPaperNote<\/code> → <code>claude plugin install deeppapernote@deeppapernote<\/code><\/li><li>通用 skills CLI：<code>npx skills add 917Dhj/DeepPaperNote<\/code>；Antigravity：<code>agy plugin install https://github.com/917Dhj/DeepPaperNote<\/code><\/li><li>之后只需说：「Generate a deep-reading note for this paper」并附上标题 / DOI / arXiv ID / PDF。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/917Dhj/DeepPaperNote\" target=\"_blank\" rel=\"noopener\">https://github.com/917Dhj/DeepPaperNote<\/a><\/li><li>主页：<a href=\"https://917dhj.github.io/DeepPaperNote/\" target=\"_blank\" rel=\"noopener\">https://917dhj.github.io/DeepPaperNote/<\/a><\/li><\/ul>",
+      "content_text": "Turn one complex paper into an Obsidian note you will actually want to keep. 来源 ：GitHub · 917Dhj/DeepPaperNote · ★ 1.6k · Python · 更新于 2026-12-19 · 归档分类：科研工具（综述） 这是什么 可在 Claude Code、Codex、Antigravity 等支持 Skills 的 Agent 中运行的论文精读 Skill：给标题、DOI、arXiv ID 或 PDF，它会读全文、生成图文并茂的深读笔记，存入 Obsidian vault 并链接到已读论文。 里面有什么 分类型精读 ：10 种论文类型各有一套读法与笔记结构，依据 50+ 评审指南 / 报告规范（如 NeurIPS 评审标准、CONSORT），在 34 篇真实论文上测试。 可溯源 ：结论回指原文，数字直接来自正文与表格；图表从 PDF 裁剪后放到对应段落，关键公式在 Obsidian 渲染；原文未报告的内容会明说而不编造。 质量门 ：保存前经过独立审查与严格质检；笔记自动归入既有领域文件夹、与库内相关论文互链，并结合你记录的研究方向写 Takeaways。 版本 ：v3.0.0，MIT 许可。 怎么用 Claude Code： claude plugin marketplace add 917Dhj/DeepPaperNote → claude plugin install deeppapernote@deeppapernote 通用 skills CLI： npx skills add 917Dhj/DeepPaperNote ；Antigravity： agy plugin install https://github.com/917Dhj/DeepPaperNote 之后只需说：「Generate a deep-reading note for this paper」并附上标题 / DOI / arXiv ID / PDF。 链接 GitHub： https://github.com/917Dhj/DeepPaperNote 主页： https://917dhj.github.io/DeepPaperNote/"
+    },
+    {
+      "id": "nature-skills",
+      "title": "Nature风格科研技能库",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "24 个适配 Nature 风格学术写作与科研绘图的 AI Agent Skills：读论文、查文献、写摘要、润色、模拟审稿、回复审稿人、做组会 PPT、画投稿级科研图，一句话即可全部安装。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "Yuan1z0825（袁一哲）",
+        "url": "https://github.com/Yuan1z0825/nature-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "Nature 风格",
+        "科研绘图",
+        "论文润色",
+        "Agent Skills"
+      ],
+      "image": "wikis/research-tools/nature-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 Yuan1z0825/nature-skills 封面",
+      "wiki": "wikis/research-tools/nature-skills/README.md",
+      "archived_at": "2026-12-23T10:17:55+08:00",
+      "content_html": "<blockquote><p>符合 nature 论文学术表达和科研绘图的 Skill。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/Yuan1z0825/nature-skills\" target=\"_blank\" rel=\"noopener\">Yuan1z0825/nature-skills<\/a> · ★ 57.9k · Python · 更新于 2026-12-23 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>袁一哲发起的科研 Skill 合集（共 24 个），覆盖读论文、查文献、画科研图、润色稿件、写论文、模拟审稿、准备组会汇报等场景，适配支持 Skills 的 AI Agent。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>阅读与文献<\/strong>：<code>nature-reader<\/code>（带来源锚点、图文对应、公式渲染的中英对照全文 Markdown）、<code>nature-paper-xray<\/code>（讲透论文推理）、<code>nature-academic-search<\/code>、<code>nature-citation<\/code>、<code>nature-ref-verifier<\/code>、<code>nature-literature-pipeline<\/code>。<\/li><li><strong>写作与投稿<\/strong>：<code>nature-writing<\/code>、<code>nature-polishing<\/code>（Nature 风格英文润色）、<code>nature-figure<\/code>（面向 Nature 的投稿级科研绘图，含多面板对齐、文字 / 图形碰撞审计，参考 figures4papers 示例）、<code>nature-statistics<\/code>、<code>nature-reviewer<\/code>（三份互盲审稿报告）、<code>nature-response<\/code>（返修回复套件）。<\/li><li><strong>汇报与转化<\/strong>：<code>nature-paper2ppt<\/code>（中文组会 PPTX）、<code>nature-paper2word<\/code>、<code>nature-image2ppt<\/code>、<code>nature-paper-to-patent<\/code> 等。<\/li><li>网页版 Nature Skills（natureskills.cn）可在线体验润色与绘图。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>一句话安装：把「请从 <a href=\"https://github.com/Yuan1z0825/nature-skills\" target=\"_blank\" rel=\"noopener\">https://github.com/Yuan1z0825/nature-skills<\/a> 帮我完整安装所有的技能。」发给 Agent。<\/li><li>然后直接下任务，如「把这篇 PDF 整理成中英对照的 Markdown，把每张图放在对应正文旁」「用这份 CSV 比较各组分布，标出样本量，并导出可编辑 SVG」。<\/li><li>想指定技能可直接说「请用 <code>nature-reader<\/code> 读这篇论文」。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/Yuan1z0825/nature-skills\" target=\"_blank\" rel=\"noopener\">https://github.com/Yuan1z0825/nature-skills<\/a><\/li><li>网页版：<a href=\"https://natureskills.cn\" target=\"_blank\" rel=\"noopener\">https://natureskills.cn<\/a><\/li><\/ul>",
+      "content_text": "符合 nature 论文学术表达和科研绘图的 Skill。 来源 ：GitHub · Yuan1z0825/nature-skills · ★ 57.9k · Python · 更新于 2026-12-23 · 归档分类：科研工具（综述） 这是什么 袁一哲发起的科研 Skill 合集（共 24 个），覆盖读论文、查文献、画科研图、润色稿件、写论文、模拟审稿、准备组会汇报等场景，适配支持 Skills 的 AI Agent。 里面有什么 阅读与文献 ： nature-reader （带来源锚点、图文对应、公式渲染的中英对照全文 Markdown）、 nature-paper-xray （讲透论文推理）、 nature-academic-search 、 nature-citation 、 nature-ref-verifier 、 nature-literature-pipeline 。 写作与投稿 ： nature-writing 、 nature-polishing （Nature 风格英文润色）、 nature-figure （面向 Nature 的投稿级科研绘图，含多面板对齐、文字 / 图形碰撞审计，参考 figures4papers 示例）、 nature-statistics 、 nature-reviewer （三份互盲审稿报告）、 nature-response （返修回复套件）。 汇报与转化 ： nature-paper2ppt （中文组会 PPTX）、 nature-paper2word 、 nature-image2ppt 、 nature-paper-to-patent 等。 网页版 Nature Skills（natureskills.cn）可在线体验润色与绘图。 怎么用 一句话安装：把「请从 https://github.com/Yuan1z0825/nature-skills 帮我完整安装所有的技能。」发给 Agent。 然后直接下任务，如「把这篇 PDF 整理成中英对照的 Markdown，把每张图放在对应正文旁」「用这份 CSV 比较各组分布，标出样本量，并导出可编辑 SVG」。 想指定技能可直接说「请用 nature-reader 读这篇论文」。 链接 GitHub： https://github.com/Yuan1z0825/nature-skills 网页版： https://natureskills.cn"
+    },
     {
       "id": "connect-ai",
       "title": "把设计数据接进AI",

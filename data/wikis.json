@@ -1,6 +1,294 @@
 {
-  "updated_at": "2026-12-23T10:08:19+08:00",
+  "updated_at": "2026-12-23T10:24:43+08:00",
   "wikis": [
+    {
+      "id": "figures4papers",
+      "title": "顶会论文配图脚本库",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "耶鲁博士生陈刘开源的个人论文配图 Python 脚本合集：图例发表于 Nature Machine Intelligence、ICML、NeurIPS、ECCV 等顶会顶刊，并附带可直接给 AI 编码助手使用的 scientific-figure-making Skill。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "ChenLiu-1996（陈刘）",
+        "url": "https://github.com/ChenLiu-1996/figures4papers",
+        "published_at": ""
+      },
+      "tags": [
+        "论文配图",
+        "Python",
+        "科研绘图",
+        "Agent Skill"
+      ],
+      "image": "wikis/research-tools/figures4papers/cover.jpg",
+      "image_alt": "GitHub 仓库 ChenLiu-1996/figures4papers 封面",
+      "wiki": "wikis/research-tools/figures4papers/README.md",
+      "archived_at": "2026-12-23T10:19:45+08:00"
+    },
+    {
+      "id": "supervisor-skills",
+      "title": "AI科研副导师技能包",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "香港科大（广州）骆昱宇团队把博导十年科研经验做成一批可调用 AI Skill，覆盖选题评估、引言与正文写作、润色、文献调研、预审稿到论文配图，从 Idea 到投稿都有方法论。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "HKUSTDial（骆昱宇团队）",
+        "url": "https://github.com/HKUSTDial/Supervisor-Skills",
+        "published_at": ""
+      },
+      "tags": [
+        "科研写作",
+        "Agent Skill",
+        "文献调研",
+        "论文投稿"
+      ],
+      "image": "wikis/research-tools/supervisor-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 HKUSTDial/Supervisor-Skills 封面",
+      "wiki": "wikis/research-tools/supervisor-skills/README.md",
+      "archived_at": "2026-12-23T10:19:35+08:00"
+    },
+    {
+      "id": "math-to-manim",
+      "title": "数学论文转动画短片",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "开源 Manim 动画管线：把数学 / 物理论文或问题变成最长约 4 分钟的 3D 动画讲解——六个规划阶段产出分镜，每个 act 由独立编码 agent 写 Manim、渲染自检并修正。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "HarleyCoops",
+        "url": "https://github.com/HarleyCoops/Math-To-Manim",
+        "published_at": ""
+      },
+      "tags": [
+        "Manim",
+        "数学动画",
+        "科普视频",
+        "多 Agent"
+      ],
+      "image": "wikis/visual-explainer/math-to-manim/cover.jpg",
+      "image_alt": "GitHub 仓库 HarleyCoops/Math-To-Manim 封面",
+      "wiki": "wikis/visual-explainer/math-to-manim/README.md",
+      "archived_at": "2026-12-23T10:19:25+08:00"
+    },
+    {
+      "id": "karpathy-claude-md",
+      "title": "AI编码四条铁律",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "把 Karpathy 对 LLM 写代码的观察压缩成约 65 行 CLAUDE.md：先思考再动手、简洁优先、精准手术式修改、目标驱动执行；社区流传能把编码准确率从 65% 提到 94%（无权威基准背书）。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "multica-ai（原 forrestchang）",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "CLAUDE.md",
+        "Claude Code",
+        "AI 编程",
+        "提示词"
+      ],
+      "image": "wikis/ai-engineering/karpathy-claude-md/cover.jpg",
+      "image_alt": "GitHub 仓库 multica-ai/andrej-karpathy-skills 封面",
+      "wiki": "wikis/ai-engineering/karpathy-claude-md/README.md",
+      "archived_at": "2026-12-23T10:19:15+08:00"
+    },
+    {
+      "id": "os-taxonomy",
+      "title": "孩子先学什么知识图谱",
+      "category": "教育学习",
+      "category_slug": "education",
+      "summary": "Marble 开源的小学知识图谱：1,861 个细分知识点、4,003 条先修关系、9 个学科，对齐国家课程标准，用前置图回答「先学什么、为什么学」。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "withmarbleapp（Marble）",
+        "url": "https://github.com/withmarbleapp/os-taxonomy",
+        "published_at": ""
+      },
+      "tags": [
+        "知识图谱",
+        "小学教育",
+        "先修关系",
+        "开源课程"
+      ],
+      "image": "wikis/education/os-taxonomy/cover.jpg",
+      "image_alt": "GitHub 仓库 withmarbleapp/os-taxonomy 封面",
+      "wiki": "wikis/education/os-taxonomy/README.md",
+      "archived_at": "2026-12-23T10:19:05+08:00"
+    },
+    {
+      "id": "china-textbook",
+      "title": "全学段教材PDF开源库",
+      "category": "教育学习",
+      "category_slug": "education",
+      "summary": "集中开源的小学、初中、高中到大学 PDF 教材库（14 个学科，源自国家中小学智慧教育平台），应对教材被加水印倒卖、部分地区资源获取难的问题。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "TapXWorld",
+        "url": "https://github.com/TapXWorld/ChinaTextbook",
+        "published_at": ""
+      },
+      "tags": [
+        "教材",
+        "PDF",
+        "开源教育",
+        "国家中小学智慧教育平台"
+      ],
+      "image": "wikis/education/china-textbook/cover.jpg",
+      "image_alt": "GitHub 仓库 TapXWorld/ChinaTextbook 封面",
+      "wiki": "wikis/education/china-textbook/README.md",
+      "archived_at": "2026-12-23T10:18:55+08:00"
+    },
+    {
+      "id": "scientific-agent-skills",
+      "title": "科研Agent技能大全",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "K-Dense 开源科研 Agent 技能库：177 个已验证 Skill、覆盖 100+ 科学数据库，MIT 许可，支持 Claude Code、Cursor、Codex、Gemini CLI 等，号称被 250,000+ 科学家使用。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "K-Dense-AI",
+        "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "科研 Agent",
+        "Agent Skills",
+        "科学数据库",
+        "MIT"
+      ],
+      "image": "wikis/research-tools/scientific-agent-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 K-Dense-AI/scientific-agent-skills 封面",
+      "wiki": "wikis/research-tools/scientific-agent-skills/README.md",
+      "archived_at": "2026-12-23T10:18:45+08:00"
+    },
+    {
+      "id": "anatomy",
+      "title": "概念具象化成可交互图",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "一个 Claude Skill：把抽象概念做成真实可运转的等距插画——用几十个带阴影的小零件拼成机械、锁具、绘图仪或物理装置，输出 SVG / WebGL / 3D 并随鼠标与键盘互动。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "wheresryan22",
+        "url": "https://github.com/wheresryan22/anatomy",
+        "published_at": ""
+      },
+      "tags": [
+        "可视化",
+        "交互图解",
+        "SVG",
+        "物理实验"
+      ],
+      "image": "wikis/visual-explainer/anatomy/cover.jpg",
+      "image_alt": "GitHub 仓库 wheresryan22/anatomy 封面",
+      "wiki": "wikis/visual-explainer/anatomy/README.md",
+      "archived_at": "2026-12-23T10:18:35+08:00"
+    },
+    {
+      "id": "agency-agents",
+      "title": "专家级Agent角色库",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "MIT 开源的超级 AI 角色提示词库 The Agency：140+ 个专家级 Agent 角色，横跨工程、设计、营销、销售、产品、测试、安全、金融、医疗、学术等 18 个部门，每个角色都有性格、流程和交付标准。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "msitarzewski",
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "published_at": ""
+      },
+      "tags": [
+        "Agent 角色",
+        "提示词库",
+        "多 Agent",
+        "MIT"
+      ],
+      "image": "wikis/ai-engineering/agency-agents/cover.jpg",
+      "image_alt": "GitHub 仓库 msitarzewski/agency-agents 封面",
+      "wiki": "wikis/ai-engineering/agency-agents/README.md",
+      "archived_at": "2026-12-23T10:18:25+08:00"
+    },
+    {
+      "id": "agent-memory-design",
+      "title": "Agent长期记忆设计九章",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "一份长推：如果自己开发 Agent，长期记忆系统该怎么设计——拆成记忆准入、分层记忆、双路径写入、主动检索、后台整合、时序与遗忘、隔离治理、程序性记忆、存储架构九个部分。",
+      "capture": "copy",
+      "source": {
+        "platform": "X",
+        "author": "meow meow2149 (@meow2149)",
+        "url": "https://x.com/meow2149/status/2126748351265968611",
+        "published_at": "2026-11-29T02:41:34+08:00"
+      },
+      "tags": [
+        "Agent",
+        "长期记忆",
+        "Memory Subsystem",
+        "架构设计"
+      ],
+      "image": "wikis/ai-engineering/agent-memory-design/cover.jpg",
+      "image_alt": "Agent 长期记忆系统 Harness Memory Subsystem 九部分结构图",
+      "wiki": "wikis/ai-engineering/agent-memory-design/README.md",
+      "archived_at": "2026-12-23T10:18:15+08:00"
+    },
+    {
+      "id": "deeppapernote",
+      "title": "论文精读笔记生成器",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "MIT 开源的 Agent Skill：把一篇复杂论文读成可长期复用的 Obsidian 精读笔记——按 10 种论文类型匹配领域评审规范，提取图表公式贴到对应段落，并自动链接库内相关论文。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "917Dhj",
+        "url": "https://github.com/917Dhj/DeepPaperNote",
+        "published_at": ""
+      },
+      "tags": [
+        "论文精读",
+        "Obsidian",
+        "Agent Skill",
+        "科研写作"
+      ],
+      "image": "wikis/research-tools/deeppapernote/cover.jpg",
+      "image_alt": "GitHub 仓库 917Dhj/DeepPaperNote 封面",
+      "wiki": "wikis/research-tools/deeppapernote/README.md",
+      "archived_at": "2026-12-23T10:18:05+08:00"
+    },
+    {
+      "id": "nature-skills",
+      "title": "Nature风格科研技能库",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "24 个适配 Nature 风格学术写作与科研绘图的 AI Agent Skills：读论文、查文献、写摘要、润色、模拟审稿、回复审稿人、做组会 PPT、画投稿级科研图，一句话即可全部安装。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "Yuan1z0825（袁一哲）",
+        "url": "https://github.com/Yuan1z0825/nature-skills",
+        "published_at": ""
+      },
+      "tags": [
+        "Nature 风格",
+        "科研绘图",
+        "论文润色",
+        "Agent Skills"
+      ],
+      "image": "wikis/research-tools/nature-skills/cover.jpg",
+      "image_alt": "GitHub 仓库 Yuan1z0825/nature-skills 封面",
+      "wiki": "wikis/research-tools/nature-skills/README.md",
+      "archived_at": "2026-12-23T10:17:55+08:00"
+    },
     {
       "id": "connect-ai",
       "title": "把设计数据接进AI",
