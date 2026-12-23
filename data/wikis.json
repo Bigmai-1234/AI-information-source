@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-23T10:38:05+08:00",
+  "updated_at": "2026-12-23T10:52:31+08:00",
   "wikis": [
+    {
+      "id": "princeton-writing-guide",
+      "title": "普林斯顿论文写作指南",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "普林斯顿 Zhuang Liu 实验室开源的论文写作指南（中英双语，CC-BY-4.0）：从总体原则、结构、语言、格式、排版、引用、Appendix 到项目设置、LLM 使用、投稿、代码发布与传播，几十条带编号的可执行规则，附常用 LaTeX 命令和配套图表指南。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "zlab-princeton-internal（Zhuang Liu Lab @ Princeton）",
+        "url": "https://github.com/zlab-princeton-internal/writing-guide",
+        "published_at": ""
+      },
+      "tags": [
+        "论文写作",
+        "LaTeX",
+        "投稿",
+        "学术写作"
+      ],
+      "image": "wikis/research-tools/princeton-writing-guide/cover.jpg",
+      "image_alt": "GitHub 仓库 zlab-princeton-internal/writing-guide 封面",
+      "wiki": "wikis/research-tools/princeton-writing-guide/README.md",
+      "archived_at": "2026-12-23T10:53:20+08:00"
+    },
     {
       "id": "auto-literature-monitor",
       "title": "让AI自动追踪最新论文",

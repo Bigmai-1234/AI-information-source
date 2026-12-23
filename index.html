@@ -299,9 +299,9 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T10:38:05+08:00",
+  "generated_at": "2026-12-23T10:52:31+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 24,
+  "total": 25,
   "categories": [
     {
       "name": "给 AI 用",
@@ -312,7 +312,7 @@ const DATA = {
     {
       "name": "科研工具",
       "slug": "research-tools",
-      "count": 6,
+      "count": 7,
       "latest": "2026-12-23"
     },
     {
@@ -347,6 +347,32 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "princeton-writing-guide",
+      "title": "普林斯顿论文写作指南",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "普林斯顿 Zhuang Liu 实验室开源的论文写作指南（中英双语，CC-BY-4.0）：从总体原则、结构、语言、格式、排版、引用、Appendix 到项目设置、LLM 使用、投稿、代码发布与传播，几十条带编号的可执行规则，附常用 LaTeX 命令和配套图表指南。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "zlab-princeton-internal（Zhuang Liu Lab @ Princeton）",
+        "url": "https://github.com/zlab-princeton-internal/writing-guide",
+        "published_at": ""
+      },
+      "tags": [
+        "论文写作",
+        "LaTeX",
+        "投稿",
+        "学术写作"
+      ],
+      "image": "wikis/research-tools/princeton-writing-guide/cover.jpg",
+      "image_alt": "GitHub 仓库 zlab-princeton-internal/writing-guide 封面",
+      "wiki": "wikis/research-tools/princeton-writing-guide/README.md",
+      "archived_at": "2026-12-23T10:53:20+08:00",
+      "content_html": "<blockquote><p>Paper writing guide for Zhuang Liu Lab @ Princeton University.<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/zlab-princeton-internal/writing-guide\" target=\"_blank\" rel=\"noopener\">zlab-princeton-internal/writing-guide<\/a> · ★ 3.3k · 中文 / 英文双语 · 更新于 2026-12-19 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>普林斯顿大学 Zhuang Liu（刘壮）实验室开源的论文写作指南，由 Zhuang Liu 本人撰写，提供中文（<code>README_CN.md<\/code>）和英文（<code>README.md<\/code>）两个版本，CC-BY-4.0 许可。原本是写给组内成员看的，核心是「为读者写作」——好的写作能让论文的贡献更好地传达给学术社区。另配一份 Figure &amp; Table Guide。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>总体原则 G.1–G.5<\/strong>：始终为读者写作，不是为自己写；非常清楚地说明最重要的贡献；讲一个有矛盾的故事；大部分实验要支撑核心贡献；不要 overclaim。<\/li><li><strong>结构 S.1–S.12<\/strong>：每段围绕一个要点；段落 5–8 行（单栏）/ 约 14 行（双栏）；Abstract 控制在 18 行内；introduction 不放方法层细节；多写 failure cases 与 limitations；related work 建议放在 conclusion 前且 2–3 段；Conclusion 必须超越 abstract；不要 subsubsection。<\/li><li><strong>语言 L.1–L.10<\/strong>：删掉能删的词；不用 novel、critical、great 自夸；零语法 / 拼写错误（含 caption）；避免 delve、underscore 等 AI 味词；不要无引用地写 \"commonly assumed\"；全文时态一致；缩写首次出现写全称；分清 i.e. 与 e.g.。<\/li><li><strong>格式 F.1–F.7<\/strong>：写法全文一致；少用破折号与粗体；只在句首 / 标题 / 专有名词大写；统一数字精度与数学环境；推荐紧凑的 \\paragraph 定义。<\/li><li><strong>排版 LA.1–LA.4<\/strong>：消灭 widow line / widow paragraph；写作阶段不要为页数压缩内容；图表紧跟对应文字；定稿后检查自动排版留下的间距与大块空白。<\/li><li><strong>引用 C.1–C.10<\/strong>：引用要精准且逐条核实（别用 LLM 编的 bib）；参考规模 60 篇以上；<code>\\citet<\/code> / <code>\\citep<\/code> 正确使用；会议名只用 4 字母缩写；多篇引用按时间排序；引用链接用柔和颜色。<\/li><li><strong>Appendix AP.1–AP.8<\/strong>：与正文同标准；避免一页只有一个小图；正文提到的附录内容必须存在；长附录加目录；开头用 <code>\\section*{\\Large Appendix}<\/code>。<\/li><li><strong>项目设置 P.1–P.5<\/strong>：Overleaf 同步 Dropbox；单一 <code>main.tex<\/code>；方法名用 <code>\\newcommand<\/code> + <code>\\xspace<\/code>；及时删除旧文件；装 Grammarly 扩展。<\/li><li><strong>LLM 使用 LLM.1–LLM.4<\/strong>：不要让 LLM 或 coding agent 直接改文字；先看会议对 LLM 的规定；用 coding agent 同时读 <code>.tex<\/code> 与 PDF 逐条对照检查；多模型、多轮 session 复查。<\/li><li><strong>投稿 SUB.1–SUB.4<\/strong>：会议正文正好占满页数；OpenReview / arXiv 摘要与 PDF 最终版一致；删除所有批注与 LaTeX 注释后再公开源码；接收后在 arXiv comments 注明会议。<\/li><li><strong>代码发布 CR.1–CR.4 与传播 D.1–D.6<\/strong>：README 写运行命令、论文链接与 bib；用 X thread、LinkedIn、blog / project website、5 分钟讲解视频、talks 扩散工作，不炒作。<\/li><li><strong>实用 LaTeX 命令<\/strong>：microtype、<code>\\xspace<\/code>、hyperref 配色、URL 换行、<code>\\paragraph<\/code> 间距、批注开关，可直接复制。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>写作前先通读一遍，争取一次做对；初稿写完再逐条对照会多花好几天。<\/li><li>中文直接看 <code>README_CN.md<\/code>，英文看 <code>README.md<\/code>；规则都带编号（G / S / L / F / LA / C / AP / P / LLM / SUB / CR / D），方便引用和逐条打勾。<\/li><li>投稿前把指南发给 Claude Code / Codex，让它按编号逐条检查 <code>.tex<\/code> 与 PDF（指南自己的 LLM.3 也推荐这么用）。<\/li><li>图表单独看配套的 Figure &amp; Table Guide。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/zlab-princeton-internal/writing-guide\" target=\"_blank\" rel=\"noopener\">https://github.com/zlab-princeton-internal/writing-guide<\/a><\/li><li>图表指南：<a href=\"https://github.com/zlab-princeton-internal/figure-guide\" target=\"_blank\" rel=\"noopener\">https://github.com/zlab-princeton-internal/figure-guide<\/a><\/li><li>作者主页：<a href=\"https://liuzhuang13.github.io/\" target=\"_blank\" rel=\"noopener\">https://liuzhuang13.github.io/<\/a><\/li><\/ul>",
+      "content_text": "Paper writing guide for Zhuang Liu Lab @ Princeton University. 来源 ：GitHub · zlab-princeton-internal/writing-guide · ★ 3.3k · 中文 / 英文双语 · 更新于 2026-12-19 · 归档分类：科研工具（综述） 这是什么 普林斯顿大学 Zhuang Liu（刘壮）实验室开源的论文写作指南，由 Zhuang Liu 本人撰写，提供中文（ README_CN.md ）和英文（ README.md ）两个版本，CC-BY-4.0 许可。原本是写给组内成员看的，核心是「为读者写作」——好的写作能让论文的贡献更好地传达给学术社区。另配一份 Figure & Table Guide。 里面有什么 总体原则 G.1–G.5 ：始终为读者写作，不是为自己写；非常清楚地说明最重要的贡献；讲一个有矛盾的故事；大部分实验要支撑核心贡献；不要 overclaim。 结构 S.1–S.12 ：每段围绕一个要点；段落 5–8 行（单栏）/ 约 14 行（双栏）；Abstract 控制在 18 行内；introduction 不放方法层细节；多写 failure cases 与 limitations；related work 建议放在 conclusion 前且 2–3 段；Conclusion 必须超越 abstract；不要 subsubsection。 语言 L.1–L.10 ：删掉能删的词；不用 novel、critical、great 自夸；零语法 / 拼写错误（含 caption）；避免 delve、underscore 等 AI 味词；不要无引用地写 \"commonly assumed\"；全文时态一致；缩写首次出现写全称；分清 i.e. 与 e.g.。 格式 F.1–F.7 ：写法全文一致；少用破折号与粗体；只在句首 / 标题 / 专有名词大写；统一数字精度与数学环境；推荐紧凑的 \\paragraph 定义。 排版 LA.1–LA.4 ：消灭 widow line / widow paragraph；写作阶段不要为页数压缩内容；图表紧跟对应文字；定稿后检查自动排版留下的间距与大块空白。 引用 C.1–C.10 ：引用要精准且逐条核实（别用 LLM 编的 bib）；参考规模 60 篇以上； \\citet / \\citep 正确使用；会议名只用 4 字母缩写；多篇引用按时间排序；引用链接用柔和颜色。 Appendix AP.1–AP.8 ：与正文同标准；避免一页只有一个小图；正文提到的附录内容必须存在；长附录加目录；开头用 \\section*{\\Large Appendix} 。 项目设置 P.1–P.5 ：Overleaf 同步 Dropbox；单一 main.tex ；方法名用 \\newcommand + \\xspace ；及时删除旧文件；装 Grammarly 扩展。 LLM 使用 LLM.1–LLM.4 ：不要让 LLM 或 coding agent 直接改文字；先看会议对 LLM 的规定；用 coding agent 同时读 .tex 与 PDF 逐条对照检查；多模型、多轮 session 复查。 投稿 SUB.1–SUB.4 ：会议正文正好占满页数；OpenReview / arXiv 摘要与 PDF 最终版一致；删除所有批注与 LaTeX 注释后再公开源码；接收后在 arXiv comments 注明会议。 代码发布 CR.1–CR.4 与传播 D.1–D.6 ：README 写运行命令、论文链接与 bib；用 X thread、LinkedIn、blog / project website、5 分钟讲解视频、talks 扩散工作，不炒作。 实用 LaTeX 命令 ：microtype、 \\xspace 、hyperref 配色、URL 换行、 \\paragraph 间距、批注开关，可直接复制。 怎么用 写作前先通读一遍，争取一次做对；初稿写完再逐条对照会多花好几天。 中文直接看 README_CN.md ，英文看 README.md ；规则都带编号（G / S / L / F / LA / C / AP / P / LLM / SUB / CR / D），方便引用和逐条打勾。 投稿前把指南发给 Claude Code / Codex，让它按编号逐条检查 .tex 与 PDF（指南自己的 LLM.3 也推荐这么用）。 图表单独看配套的 Figure & Table Guide。 链接 GitHub： https://github.com/zlab-princeton-internal/writing-guide 图表指南： https://github.com/zlab-princeton-internal/figure-guide 作者主页： https://liuzhuang13.github.io/"
+    },
     {
       "id": "auto-literature-monitor",
       "title": "让AI自动追踪最新论文",
