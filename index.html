@@ -299,9 +299,9 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T10:52:31+08:00",
+  "generated_at": "2026-12-23T14:36:04+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 25,
+  "total": 26,
   "categories": [
     {
       "name": "给 AI 用",
@@ -312,7 +312,7 @@ const DATA = {
     {
       "name": "科研工具",
       "slug": "research-tools",
-      "count": 7,
+      "count": 8,
       "latest": "2026-12-23"
     },
     {
@@ -347,6 +347,32 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "pubmed-search-skill",
+      "title": "PubMed检索技能",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "给 AI 编码助手用的 PubMed 检索 Skill：走官方 NCBI E-utilities 接口，先提 Narrow / Moderate / Broad 三档检索式并预览命中数，经你确认再检索，返回标题、作者、期刊、DOI、摘要、MeSH 等元数据；零依赖、免 API Key，支持 JSON / Markdown / CSV 输出。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "YusukeKimata-Moo",
+        "url": "https://github.com/YusukeKimata-Moo/pubmed-search-skill",
+        "published_at": ""
+      },
+      "tags": [
+        "PubMed",
+        "Agent Skill",
+        "文献检索",
+        "NCBI"
+      ],
+      "image": "wikis/research-tools/pubmed-search-skill/cover.jpg",
+      "image_alt": "GitHub 仓库 YusukeKimata-Moo/pubmed-search-skill 封面",
+      "wiki": "wikis/research-tools/pubmed-search-skill/README.md",
+      "archived_at": "2026-12-23T14:37:00+08:00",
+      "content_html": "<blockquote><p>Agent skill for PubMed searches and literature retrieval<\/p><\/blockquote>\n<p><strong>来源<\/strong>：GitHub · <a href=\"https://github.com/YusukeKimata-Moo/pubmed-search-skill\" target=\"_blank\" rel=\"noopener\">YusukeKimata-Moo/pubmed-search-skill<\/a> · ★ 0 · Python · MIT · 更新于 2026-09-29 · 归档分类：科研工具（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>一个给 AI 编码助手（Antigravity、Claude Code 等）用的 Agent Skill：通过官方 NCBI E-utilities API 检索 PubMed 生物医学 / 分子生物学文献，能提出优化检索策略、执行查询、取回论文元数据与摘要，可用于文献综述、写稿与参考文献管理。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>智能检索策略<\/strong>：Agent 给出 Narrow / Moderate / Broad 三档检索式并解释，由你选。<\/li><li><strong>命中数预览<\/strong>：先用 <code>count<\/code> 看结果规模，确认范围再执行完整检索。<\/li><li><strong>丰富元数据<\/strong>：标题、作者、期刊、DOI、摘要、MeSH 主题词、关键词。<\/li><li><strong>多种输出<\/strong>：JSON / Markdown / CSV，可筛选排序（relevance / pub_date / first_author）。<\/li><li><strong>零依赖<\/strong>：只用 Python 标准库，Python 3.7+；公开接口无需 API Key（高频 &gt;3 次/秒可配 <code>NCBI_API_KEY<\/code>）。<\/li><li><strong>克制的 8 步流程<\/strong>：描述主题 → 提出 1–3 条检索式待批准 → 只展示命中数 → 你审核 → 执行 → 展示结果 → 询问是否存 CSV / Markdown → 询问是否删临时文件。<\/li><li><strong>仓库结构<\/strong>：<code>SKILL.md<\/code>（流程与 CLI 规范）、<code>references/search-design.md<\/code>（同义词扩展、范围控制、字段标签）、<code>scripts/pubmed_search.py<\/code>（count / search / fetch）。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>安装到 Agent 技能目录：<\/li><\/ul>\n<pre><code>git clone https://github.com/YusukeKimata-Moo/pubmed-search-skill.git ~/.agents/skills/pubmed-search<\/code><\/pre>\n<ul><li>直接对 Agent 说：「Search PubMed for recent papers about CRISPR-Cas9 genome editing」「Find review articles on autophagy in cancer」「Get the abstract and details for PMID 32553272」。<\/li><li>也可直接调脚本（复杂检索式建议写进文件）：<\/li><\/ul>\n<pre><code>python scripts/pubmed_search.py count --query-file /tmp/q.txt\npython scripts/pubmed_search.py --format markdown search --query-file /tmp/q.txt --max 20\npython scripts/pubmed_search.py --format csv --output results.csv search --query-file /tmp/q.txt --max 50\npython scripts/pubmed_search.py --format markdown fetch 32553272<\/code><\/pre>\n<ul><li>接口端点：<code>esearch<\/code>（检索与命中数）、<code>esummary<\/code>（摘要信息）、<code>efetch<\/code>（完整详情与摘要），均来自 <code>eutils.ncbi.nlm.nih.gov/entrez/eutils/<\/code>。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>GitHub：<a href=\"https://github.com/YusukeKimata-Moo/pubmed-search-skill\" target=\"_blank\" rel=\"noopener\">https://github.com/YusukeKimata-Moo/pubmed-search-skill<\/a><\/li><li>NCBI E-utilities 文档：<a href=\"https://www.ncbi.nlm.nih.gov/books/NBK25497/\" target=\"_blank\" rel=\"noopener\">https://www.ncbi.nlm.nih.gov/books/NBK25497/<\/a><\/li><li>PubMed：<a href=\"https://pubmed.ncbi.nlm.nih.gov/\" target=\"_blank\" rel=\"noopener\">https://pubmed.ncbi.nlm.nih.gov/<\/a><\/li><\/ul>",
+      "content_text": "Agent skill for PubMed searches and literature retrieval 来源 ：GitHub · YusukeKimata-Moo/pubmed-search-skill · ★ 0 · Python · MIT · 更新于 2026-09-29 · 归档分类：科研工具（综述） 这是什么 一个给 AI 编码助手（Antigravity、Claude Code 等）用的 Agent Skill：通过官方 NCBI E-utilities API 检索 PubMed 生物医学 / 分子生物学文献，能提出优化检索策略、执行查询、取回论文元数据与摘要，可用于文献综述、写稿与参考文献管理。 里面有什么 智能检索策略 ：Agent 给出 Narrow / Moderate / Broad 三档检索式并解释，由你选。 命中数预览 ：先用 count 看结果规模，确认范围再执行完整检索。 丰富元数据 ：标题、作者、期刊、DOI、摘要、MeSH 主题词、关键词。 多种输出 ：JSON / Markdown / CSV，可筛选排序（relevance / pub_date / first_author）。 零依赖 ：只用 Python 标准库，Python 3.7+；公开接口无需 API Key（高频 >3 次/秒可配 NCBI_API_KEY ）。 克制的 8 步流程 ：描述主题 → 提出 1–3 条检索式待批准 → 只展示命中数 → 你审核 → 执行 → 展示结果 → 询问是否存 CSV / Markdown → 询问是否删临时文件。 仓库结构 ： SKILL.md （流程与 CLI 规范）、 references/search-design.md （同义词扩展、范围控制、字段标签）、 scripts/pubmed_search.py （count / search / fetch）。 怎么用 安装到 Agent 技能目录： git clone https://github.com/YusukeKimata-Moo/pubmed-search-skill.git ~/.agents/skills/pubmed-search 直接对 Agent 说：「Search PubMed for recent papers about CRISPR-Cas9 genome editing」「Find review articles on autophagy in cancer」「Get the abstract and details for PMID 32553272」。 也可直接调脚本（复杂检索式建议写进文件）： python scripts/pubmed_search.py count --query-file /tmp/q.txt python scripts/pubmed_search.py --format markdown search --query-file /tmp/q.txt --max 20 python scripts/pubmed_search.py --format csv --output results.csv search --query-file /tmp/q.txt --max 50 python scripts/pubmed_search.py --format markdown fetch 32553272 接口端点： esearch （检索与命中数）、 esummary （摘要信息）、 efetch （完整详情与摘要），均来自 eutils.ncbi.nlm.nih.gov/entrez/eutils/ 。 链接 GitHub： https://github.com/YusukeKimata-Moo/pubmed-search-skill NCBI E-utilities 文档： https://www.ncbi.nlm.nih.gov/books/NBK25497/ PubMed： https://pubmed.ncbi.nlm.nih.gov/"
+    },
     {
       "id": "princeton-writing-guide",
       "title": "普林斯顿论文写作指南",

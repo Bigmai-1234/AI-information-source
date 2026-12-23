@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-23T10:52:31+08:00",
+  "updated_at": "2026-12-23T14:36:04+08:00",
   "wikis": [
+    {
+      "id": "pubmed-search-skill",
+      "title": "PubMed检索技能",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "给 AI 编码助手用的 PubMed 检索 Skill：走官方 NCBI E-utilities 接口，先提 Narrow / Moderate / Broad 三档检索式并预览命中数，经你确认再检索，返回标题、作者、期刊、DOI、摘要、MeSH 等元数据；零依赖、免 API Key，支持 JSON / Markdown / CSV 输出。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "YusukeKimata-Moo",
+        "url": "https://github.com/YusukeKimata-Moo/pubmed-search-skill",
+        "published_at": ""
+      },
+      "tags": [
+        "PubMed",
+        "Agent Skill",
+        "文献检索",
+        "NCBI"
+      ],
+      "image": "wikis/research-tools/pubmed-search-skill/cover.jpg",
+      "image_alt": "GitHub 仓库 YusukeKimata-Moo/pubmed-search-skill 封面",
+      "wiki": "wikis/research-tools/pubmed-search-skill/README.md",
+      "archived_at": "2026-12-23T14:37:00+08:00"
+    },
     {
       "id": "princeton-writing-guide",
       "title": "普林斯顿论文写作指南",
