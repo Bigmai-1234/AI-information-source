@@ -1,7 +1,12 @@
 {
   "科研工具": {
     "slug": "research-tools",
-    "count": 5,
+    "count": 6,
+    "latest": "2026-12-23"
+  },
+  "前端动效": {
+    "slug": "frontend-motion",
+    "count": 1,
     "latest": "2026-12-23"
   },
   "可视化讲解": {

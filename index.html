@@ -299,9 +299,9 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T10:24:43+08:00",
+  "generated_at": "2026-12-23T10:38:05+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 22,
+  "total": 24,
   "categories": [
     {
       "name": "给 AI 用",
@@ -312,7 +312,7 @@ const DATA = {
     {
       "name": "科研工具",
       "slug": "research-tools",
-      "count": 5,
+      "count": 6,
       "latest": "2026-12-23"
     },
     {
@@ -334,6 +334,12 @@ const DATA = {
       "latest": "2026-12-23"
     },
     {
+      "name": "前端动效",
+      "slug": "frontend-motion",
+      "count": 1,
+      "latest": "2026-12-23"
+    },
+    {
       "name": "设计规范",
       "slug": "design-spec",
       "count": 1,
@@ -341,6 +347,58 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "auto-literature-monitor",
+      "title": "让AI自动追踪最新论文",
+      "category": "科研工具",
+      "category_slug": "research-tools",
+      "summary": "用 Codex 搭一套自动化学术文献追踪系统：接入 OpenAlex、Crossref、Semantic Scholar，建个性化检索规则，AI 按标题摘要二次筛选，DOI 去重并增量写入 Obsidian / Zotero，再配置定时任务推送日报，最后封装成 Literature Monitor Skill。",
+      "capture": "copy",
+      "source": {
+        "platform": "X",
+        "author": "野生娜美酱 (@Nami1u7b)",
+        "url": "https://x.com/Nami1u7b/status/2135284377714131226",
+        "published_at": "2026-12-22T16:00:41+08:00"
+      },
+      "tags": [
+        "文献追踪",
+        "Codex",
+        "OpenAlex",
+        "科研工作流"
+      ],
+      "image": "",
+      "image_alt": "",
+      "wiki": "wikis/research-tools/auto-literature-monitor/README.md",
+      "archived_at": "2026-12-23T10:38:40+08:00",
+      "content_html": "<blockquote><p>如何让 AI 自动追踪一个研究方向的最新论文？<\/p><\/blockquote>\n<p><strong>来源<\/strong>：X · <a href=\"https://x.com/Nami1u7b/status/2135284377714131226\" target=\"_blank\" rel=\"noopener\">@Nami1u7b<\/a> · 2026-12-22 · 归档分类：科研工具（原文复制）<\/p>\n<h2>原文<\/h2>\n<p>与其每天手动打开Google Scholar搜索文献，不如利用Codex搭建一个自动化学术文献追踪系统。<\/p>\n<p>以水系锌离子电池正极材料为例，具体可以分为五个步骤。<\/p>\n<h2>01｜接入学术文献数据源<\/h2>\n<p>让Codex编写Python脚本，通过OpenAlex、Crossref、Semantic Scholar等学术数据库的API获取最新论文信息，尽量使用官方接口，而不是直接爬取网页。<\/p>\n<h2>02｜建立个性化检索规则<\/h2>\n<p>不仅设置研究方向，还可以细化监测范围：<\/p>\n<ul><li>研究关键词及其同义词；<\/li><li>重点关注的期刊；<\/li><li>领域内的核心研究团队；<\/li><li>特定材料体系与储能机制；<\/li><li>论文发表时间。<\/li><\/ul>\n<h2>03｜利用AI进行二次筛选<\/h2>\n<p>传统关键词检索容易产生大量不相关结果，可以让AI根据标题和摘要进行相关性评价，并提取以下信息：<\/p>\n<ul><li>研究解决了什么科学问题？<\/li><li>采用了什么研究策略？<\/li><li>相比已有研究有什么创新？<\/li><li>是否值得阅读全文？<\/li><li>对自己的研究课题有什么参考价值？<\/li><\/ul>\n<p>同时区分摘要明确支持的结论与AI的推测。<\/p>\n<h2>04｜建立增量更新机制<\/h2>\n<p>利用DOI和数据库ID进行文献去重，将新发现的论文自动整理成Markdown或CSV文件。<\/p>\n<p>可以进一步接入Obsidian或Zotero，将每日新增文献纳入个人科研知识库，而不是反复生成彼此独立的文献报告。<\/p>\n<h2>05｜设置定时运行与推送<\/h2>\n<p>让Codex配置系统定时任务或GitHub Actions，每天自动执行检索脚本，并通过邮件等渠道推送文献简报。<\/p>\n<p>最后，将检索规则、筛选标准、分析模板和执行脚本封装成一个Literature Monitor Skill。<\/p>\n<p>可以直接给Codex发送以下Prompt：<\/p>\n<blockquote><p>帮我搭建一个自动化学术文献追踪系统，使用OpenAlex和Crossref API，每日检索水系锌离子电池正极材料相关的新论文，按照DOI去重，根据标题和摘要进行相关性筛选，保留论文标题、作者、期刊、发表日期、DOI、创新点和推荐阅读理由，生成Markdown日报，并配置每日定时运行机制。禁止编造文献信息，缺失字段明确标注。<\/p><\/blockquote>\n<p>这套系统真正有价值的地方，不只是自动寻找最新论文，而是将文献检索、筛选、分析和知识积累连接成一个持续运行的科研工作流。<\/p>",
+      "content_text": "如何让 AI 自动追踪一个研究方向的最新论文？ 来源 ：X · @Nami1u7b · 2026-12-22 · 归档分类：科研工具（原文复制） 原文 与其每天手动打开Google Scholar搜索文献，不如利用Codex搭建一个自动化学术文献追踪系统。 以水系锌离子电池正极材料为例，具体可以分为五个步骤。 01｜接入学术文献数据源 让Codex编写Python脚本，通过OpenAlex、Crossref、Semantic Scholar等学术数据库的API获取最新论文信息，尽量使用官方接口，而不是直接爬取网页。 02｜建立个性化检索规则 不仅设置研究方向，还可以细化监测范围： 研究关键词及其同义词； 重点关注的期刊； 领域内的核心研究团队； 特定材料体系与储能机制； 论文发表时间。 03｜利用AI进行二次筛选 传统关键词检索容易产生大量不相关结果，可以让AI根据标题和摘要进行相关性评价，并提取以下信息： 研究解决了什么科学问题？ 采用了什么研究策略？ 相比已有研究有什么创新？ 是否值得阅读全文？ 对自己的研究课题有什么参考价值？ 同时区分摘要明确支持的结论与AI的推测。 04｜建立增量更新机制 利用DOI和数据库ID进行文献去重，将新发现的论文自动整理成Markdown或CSV文件。 可以进一步接入Obsidian或Zotero，将每日新增文献纳入个人科研知识库，而不是反复生成彼此独立的文献报告。 05｜设置定时运行与推送 让Codex配置系统定时任务或GitHub Actions，每天自动执行检索脚本，并通过邮件等渠道推送文献简报。 最后，将检索规则、筛选标准、分析模板和执行脚本封装成一个Literature Monitor Skill。 可以直接给Codex发送以下Prompt： 帮我搭建一个自动化学术文献追踪系统，使用OpenAlex和Crossref API，每日检索水系锌离子电池正极材料相关的新论文，按照DOI去重，根据标题和摘要进行相关性筛选，保留论文标题、作者、期刊、发表日期、DOI、创新点和推荐阅读理由，生成Markdown日报，并配置每日定时运行机制。禁止编造文献信息，缺失字段明确标注。 这套系统真正有价值的地方，不只是自动寻找最新论文，而是将文献检索、筛选、分析和知识积累连接成一个持续运行的科研工作流。"
+    },
+    {
+      "id": "six-ui-motion-libraries",
+      "title": "六个炫酷前端UI动效库",
+      "category": "前端动效",
+      "category_slug": "frontend-motion",
+      "summary": "Codex 做出来的网站像期末作业？这条推文整理了 6 个现成的动效组件库：React Bits、Aceternity UI、Motion Primitives、Cult UI、Animate UI 和 Libraries.dev，水波纹、液态金属、流光边框、粒子加载、3D 卡片到 AI 思考小球都有现成品，直接把组件链接甩给 AI 比口头描述半天管用。",
+      "capture": "copy",
+      "source": {
+        "platform": "X",
+        "author": "jackluos (@jackluos3lpo)",
+        "url": "https://x.com/jackluos3lpo/status/2134911869416808690",
+        "published_at": "2026-12-21T15:20:29+08:00"
+      },
+      "tags": [
+        "前端动效",
+        "UI 组件库",
+        "Vibe Coding",
+        "开源资源"
+      ],
+      "image": "wikis/frontend-motion/six-ui-motion-libraries/cover.jpg",
+      "image_alt": "Libraries.dev 动效演示 Distortion waves：红绿蓝位移波纹特效",
+      "wiki": "wikis/frontend-motion/six-ui-motion-libraries/README.md",
+      "archived_at": "2026-12-23T10:38:30+08:00",
+      "content_html": "<blockquote><p>我终于知道为什么有些人用 Codex 做出来的网站像苹果官网，我做出来的像大学生期末作业了。😭<\/p><\/blockquote>\n<p><strong>来源<\/strong>：X · <a href=\"https://x.com/jackluos3lpo/status/2134911869416808690\" target=\"_blank\" rel=\"noopener\">@jackluos3lpo<\/a> · 2026-12-21 · 归档分类：前端动效（原文复制）<\/p>\n<h2>原文<\/h2>\n<p>人家连按钮点下去泛起的水波纹，都有专门的开源库。<\/p>\n<p>液态金属、流光边框、粒子加载、3D 卡片、果冻动画，甚至连 AI 思考时转的那个小球都有现成的。<\/p>\n<p>整理了 6 个前端 UI 神器，直接喂给 Codex、Muse、反重力都能用。<\/p>\n<h2>六个前端 UI 神器<\/h2>\n<div class=\"table-wrap\"><table><thead><tr><th>#<\/th><th>库<\/th><th>特点<\/th><th>链接<\/th><\/tr><\/thead><tbody><tr><td>①<\/td><td>React Bits<\/td><td>各种炫酷的文字、背景和交互动效<\/td><td><a href=\"https://reactbits.dev\" target=\"_blank\" rel=\"noopener\">https://reactbits.dev<\/a><\/td><\/tr><tr><td>②<\/td><td>Aceternity UI<\/td><td>高级感拉满的网页组件<\/td><td><a href=\"https://ui.aceternity.com\" target=\"_blank\" rel=\"noopener\">https://ui.aceternity.com<\/a><\/td><\/tr><tr><td>③<\/td><td>Motion Primitives<\/td><td>各种丝滑的微交互动画<\/td><td><a href=\"https://motion-primitives.com\" target=\"_blank\" rel=\"noopener\">https://motion-primitives.com<\/a><\/td><\/tr><tr><td>④<\/td><td>Cult UI<\/td><td>精致的创意交互组件<\/td><td><a href=\"https://cult-ui.com\" target=\"_blank\" rel=\"noopener\">https://cult-ui.com<\/a><\/td><\/tr><tr><td>⑤<\/td><td>Animate UI<\/td><td>自带动画效果的 UI 组件库<\/td><td><a href=\"https://animate-ui.com\" target=\"_blank\" rel=\"noopener\">https://animate-ui.com<\/a><\/td><\/tr><tr><td>⑥<\/td><td>Libraries.dev<\/td><td>视频里的各种神仙动效就在这里<\/td><td><a href=\"https://libraries.dev\" target=\"_blank\" rel=\"noopener\">https://libraries.dev<\/a><\/td><\/tr><\/tbody><\/table><\/div>\n<p>以后做网站别再跟 AI 说「帮我做得高级一点」了。<\/p>\n<p>直接把喜欢的组件链接甩给它，比你跟它描述半个小时都有用。😂<\/p>",
+      "content_text": "我终于知道为什么有些人用 Codex 做出来的网站像苹果官网，我做出来的像大学生期末作业了。😭 来源 ：X · @jackluos3lpo · 2026-12-21 · 归档分类：前端动效（原文复制） 原文 人家连按钮点下去泛起的水波纹，都有专门的开源库。 液态金属、流光边框、粒子加载、3D 卡片、果冻动画，甚至连 AI 思考时转的那个小球都有现成的。 整理了 6 个前端 UI 神器，直接喂给 Codex、Muse、反重力都能用。 六个前端 UI 神器 # 库 特点 链接 ① React Bits 各种炫酷的文字、背景和交互动效 https://reactbits.dev ② Aceternity UI 高级感拉满的网页组件 https://ui.aceternity.com ③ Motion Primitives 各种丝滑的微交互动画 https://motion-primitives.com ④ Cult UI 精致的创意交互组件 https://cult-ui.com ⑤ Animate UI 自带动画效果的 UI 组件库 https://animate-ui.com ⑥ Libraries.dev 视频里的各种神仙动效就在这里 https://libraries.dev 以后做网站别再跟 AI 说「帮我做得高级一点」了。 直接把喜欢的组件链接甩给它，比你跟它描述半个小时都有用。😂"
+    },
     {
       "id": "figures4papers",
       "title": "顶会论文配图脚本库",
