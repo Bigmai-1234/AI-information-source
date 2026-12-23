@@ -263,7 +263,7 @@ def build() -> dict:
 
     cats_sorted = sorted(cats_new.items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     categories = [{"name": k, **v} for k, v in cats_sorted]
-    CATS_JSON.write_text(json.dumps(cats_new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    CATS_JSON.write_text(json.dumps(cats_new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     payload = {
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
@@ -278,11 +278,11 @@ def build() -> dict:
     template = TEMPLATE.read_text(encoding="utf-8")
     if MARKER not in template:
         raise SystemExit(f"template is missing the data marker: {MARKER}")
-    INDEX.write_text(template.replace(MARKER, js), encoding="utf-8")
+    INDEX.write_text(template.replace(MARKER, js), encoding="utf-8", newline="\n")
 
     # record table as CSV (UTF-8 BOM so Excel opens it cleanly)
     with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as f:
-        wr = csv.writer(f)
+        wr = csv.writer(f, lineterminator="\n")
         wr.writerow(CSV_HEADER)
         for w in enriched:
             src = w.get("source") or {}

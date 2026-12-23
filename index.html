@@ -45,10 +45,12 @@
   [hidden]{display:none !important}
   html{-webkit-text-size-adjust:100%}
   body{
+    min-height:100vh; display:flex; flex-direction:column;
     margin:0; background-color:var(--bg); background-image:var(--bg-grad); background-repeat:no-repeat;
     color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6;
     -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
   }
+  main.wrap{flex:1 0 auto}
   body.locked{overflow:hidden}
   ::selection{background:var(--accent-soft); color:var(--ink)}
   a{color:inherit}
@@ -167,6 +169,7 @@
   .prose td{padding:10px 13px; vertical-align:top; border-bottom:1px solid var(--line); color:var(--ink-2)}
   .prose tr:last-child td{border-bottom:0}
   .prose td:first-child{color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums}
+  .prose td:last-child,.prose th:last-child{white-space:nowrap}
   .prose td a{overflow-wrap:anywhere}
 
   .source-bar{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px 20px; margin-top:30px; padding:16px 18px; background:var(--bg); border:1px solid var(--line); border-radius:16px}
@@ -284,11 +287,43 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T09:40:37+08:00",
+  "generated_at": "2026-12-23T09:43:11+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 0,
-  "categories": [],
-  "wikis": []
+  "total": 1,
+  "categories": [
+    {
+      "name": "设计规范",
+      "slug": "design-spec",
+      "count": 1,
+      "latest": "2026-12-23"
+    }
+  ],
+  "wikis": [
+    {
+      "id": "six-spacing-guidelines",
+      "title": "六份大厂UI间距规范",
+      "category": "设计规范",
+      "category_slug": "design-spec",
+      "summary": "AI 写的组件常显得廉价，原因之一是间距全靠猜。帖子列出苹果、谷歌、微软、IBM、Atlassian、蚂蚁六套设计系统的间距规范，是约束 AI 生成 UI 的现成清单。",
+      "source": {
+        "platform": "X",
+        "author": "阿零 @awe0_io",
+        "url": "https://x.com/awe0_io/status/2135199064694378872",
+        "published_at": "2026-12-22T10:21:41+08:00"
+      },
+      "tags": [
+        "间距规范",
+        "设计系统",
+        "AI 前端"
+      ],
+      "image": "wikis/design-spec/six-spacing-guidelines/cover.jpg",
+      "image_alt": "六份大厂 UI 间距规范示意：padding 24 / gap 16·8 / radius 24 / 8pt grid",
+      "wiki": "wikis/design-spec/six-spacing-guidelines/README.md",
+      "archived_at": "2026-12-23T09:40:46+08:00",
+      "content_html": "<blockquote><p>AI 写的组件为啥总有股廉价感？间距全靠蒙。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：X · <a href=\"https://x.com/awe0_io/status/2135199064694378872\" target=\"_blank\" rel=\"noopener\">@awe0_io（阿零）<\/a> · 2026-12-22<br><strong>归档<\/strong>：2026-12-23 · 分类：设计规范<\/p>\n<h2>原文<\/h2>\n<p>AI 写的组件为啥总有股廉价感？间距全靠蒙。<\/p>\n<p>6 份大厂间距规范，丢给它 👇<\/p>\n<ol><li>苹果 <a href=\"https://developer.apple.com/design/human-interface-guidelines/layout\" target=\"_blank\" rel=\"noopener\">https://developer.apple.com/design/human-interface-guidelines/layout<\/a><\/li><li>谷歌 <a href=\"https://m3.material.io/foundations/layout/grids-spacing/spacing\" target=\"_blank\" rel=\"noopener\">https://m3.material.io/foundations/layout/grids-spacing/spacing<\/a><\/li><li>微软 <a href=\"https://fluent2.microsoft.design/layout\" target=\"_blank\" rel=\"noopener\">https://fluent2.microsoft.design/layout<\/a><\/li><li>IBM <a href=\"https://carbondesignsystem.com/building-blocks/foundations/spacing/overview\" target=\"_blank\" rel=\"noopener\">https://carbondesignsystem.com/building-blocks/foundations/spacing/overview<\/a><\/li><li>Atlassian <a href=\"https://atlassian.design/foundations/spacing\" target=\"_blank\" rel=\"noopener\">https://atlassian.design/foundations/spacing<\/a><\/li><li>蚂蚁 <a href=\"https://ant.design/docs/spec/layout-cn\" target=\"_blank\" rel=\"noopener\">https://ant.design/docs/spec/layout-cn<\/a><\/li><\/ol>\n<p>先收藏<\/p>\n<h2>六份规范速查<\/h2>\n<div class=\"table-wrap\"><table><thead><tr><th>#<\/th><th>规范<\/th><th>核心规则<\/th><th>入口<\/th><\/tr><\/thead><tbody><tr><td>1<\/td><td>苹果 HIG · Layout<\/td><td>安全区域、布局边距与多尺寸适配<\/td><td><a href=\"https://developer.apple.com/design/human-interface-guidelines/layout\" target=\"_blank\" rel=\"noopener\">apple<\/a><\/td><\/tr><tr><td>2<\/td><td>谷歌 Material 3 · Grids &amp; spacing<\/td><td>栅格与间距的规则与度量<\/td><td><a href=\"https://m3.material.io/foundations/layout/grids-spacing/spacing\" target=\"_blank\" rel=\"noopener\">m3<\/a><\/td><\/tr><tr><td>3<\/td><td>微软 Fluent 2 · Layout<\/td><td>4px 基准单位；间距阶梯 0–56px（含 2 / 6 / 10 修正值）<\/td><td><a href=\"https://fluent2.microsoft.design/layout\" target=\"_blank\" rel=\"noopener\">fluent2<\/a><\/td><\/tr><tr><td>4<\/td><td>IBM Carbon · Spacing<\/td><td>2 / 4 / 8 的倍数；<code>$spacing-01<\/code>…<code>$spacing-13<\/code> 共 13 档（2–160px）<\/td><td><a href=\"https://carbondesignsystem.com/building-blocks/foundations/spacing/overview\" target=\"_blank\" rel=\"noopener\">carbon<\/a><\/td><\/tr><tr><td>5<\/td><td>Atlassian · Spacing<\/td><td>8px 基准单位；<code>space.100<\/code>=8px、<code>space.200<\/code>=16px，最高 80px<\/td><td><a href=\"https://atlassian.design/foundations/spacing\" target=\"_blank\" rel=\"noopener\">atlassian<\/a><\/td><\/tr><tr><td>6<\/td><td>蚂蚁 Ant Design · 布局<\/td><td>8 倍数网格基数、24 栅格、1440 画板<\/td><td><a href=\"https://ant.design/docs/spec/layout-cn\" target=\"_blank\" rel=\"noopener\">ant<\/a><\/td><\/tr><\/tbody><\/table><\/div>\n<h2>怎么用<\/h2>\n<ul><li>写提示词时直接点名规范，例如「按 Atlassian 8px 间距体系，卡片 padding 24、元素 gap 8/16」。<\/li><li>把对应规范的链接或上表规则丢给 AI，让间距从「凭感觉」变成「查表」。<\/li><li>六套体系都落在 4 / 8px 网格上：先定一个基准单位，再选一套阶梯。<\/li><\/ul>",
+      "content_text": "AI 写的组件为啥总有股廉价感？间距全靠蒙。 来源 ：X · @awe0_io（阿零） · 2026-12-22 归档 ：2026-12-23 · 分类：设计规范 原文 AI 写的组件为啥总有股廉价感？间距全靠蒙。 6 份大厂间距规范，丢给它 👇 苹果 https://developer.apple.com/design/human-interface-guidelines/layout 谷歌 https://m3.material.io/foundations/layout/grids-spacing/spacing 微软 https://fluent2.microsoft.design/layout IBM https://carbondesignsystem.com/building-blocks/foundations/spacing/overview Atlassian https://atlassian.design/foundations/spacing 蚂蚁 https://ant.design/docs/spec/layout-cn 先收藏 六份规范速查 # 规范 核心规则 入口 1 苹果 HIG · Layout 安全区域、布局边距与多尺寸适配 apple 2 谷歌 Material 3 · Grids & spacing 栅格与间距的规则与度量 m3 3 微软 Fluent 2 · Layout 4px 基准单位；间距阶梯 0–56px（含 2 / 6 / 10 修正值） fluent2 4 IBM Carbon · Spacing 2 / 4 / 8 的倍数； $spacing-01 … $spacing-13 共 13 档（2–160px） carbon 5 Atlassian · Spacing 8px 基准单位； space.100 =8px、 space.200 =16px，最高 80px atlassian 6 蚂蚁 Ant Design · 布局 8 倍数网格基数、24 栅格、1440 画板 ant 怎么用 写提示词时直接点名规范，例如「按 Atlassian 8px 间距体系，卡片 padding 24、元素 gap 8/16」。 把对应规范的链接或上表规则丢给 AI，让间距从「凭感觉」变成「查表」。 六套体系都落在 4 / 8px 网格上：先定一个基准单位，再选一套阶梯。"
+    }
+  ]
 };
 const $ = (sel, root = document) => root.querySelector(sel);
 

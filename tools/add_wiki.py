@@ -152,7 +152,7 @@ def main() -> None:
     if image_rel:
         fm.append(f"image: {Path(image_rel).name}")
     fm.append("---")
-    (entry_dir / "README.md").write_text("\n".join(fm) + "\n\n" + content, encoding="utf-8")
+    (entry_dir / "README.md").write_text("\n".join(fm) + "\n\n" + content, encoding="utf-8", newline="\n")
 
     # ---- record table ---------------------------------------------------- #
     data = json.loads(WIKIS_JSON.read_text(encoding="utf-8")) if WIKIS_JSON.exists() else {"wikis": []}
@@ -180,7 +180,7 @@ def main() -> None:
     wikis.sort(key=lambda w: w.get("archived_at", ""), reverse=True)
     data["wikis"] = wikis
     data["updated_at"] = now_iso()
-    WIKIS_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    WIKIS_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 
     # ---- rebuild --------------------------------------------------------- #
     payload = build_index.build()
