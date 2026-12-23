@@ -1,6 +1,222 @@
 {
-  "updated_at": "2026-12-23T09:40:46+08:00",
+  "updated_at": "2026-12-23T10:08:19+08:00",
   "wikis": [
+    {
+      "id": "connect-ai",
+      "title": "把设计数据接进AI",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "Stringers 的接入入口：一条 Skill 安装命令把 52.5 万 App 商业数据、UI 风格、动效、付费墙、广告与 ASO 能力装进 Claude Code / Cursor / Codex，再领一个免费 API Key 解锁全量数据。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/start.html",
+        "published_at": ""
+      },
+      "tags": [
+        "Stringers",
+        "Agent Skill",
+        "API Key",
+        "AI 工作流"
+      ],
+      "image": "wikis/for-ai/connect-ai/cover.jpg",
+      "image_alt": "Stringers 接入页：把设计数据装进你的 AI",
+      "wiki": "wikis/for-ai/connect-ai/README.md",
+      "archived_at": "2026-12-23T10:15:00+08:00"
+    },
+    {
+      "id": "ui-style-library",
+      "title": "452套App界面风格库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "452 套高颜值 App UI 风格，每套配 4 张手机界面预览和一份可复制的 DESIGN.md（配色、字体、组件规范），挑一套就能让 AI 照着做。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/styles/",
+        "published_at": ""
+      },
+      "tags": [
+        "UI 风格",
+        "DESIGN.md",
+        "iOS 设计",
+        "设计系统"
+      ],
+      "image": "wikis/for-ai/ui-style-library/cover.jpg",
+      "image_alt": "UI 风格库页面：452 套 App 界面风格与 DESIGN.md",
+      "wiki": "wikis/for-ai/ui-style-library/README.md",
+      "archived_at": "2026-12-23T10:14:50+08:00"
+    },
+    {
+      "id": "brand-design-library",
+      "title": "300家品牌设计语言库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "300 家知名品牌的 DESIGN.md 设计语言：每家配 4 屏中英双语 App 示例、5 枚角色色板与 3 条设计法则，可一键复制给 AI。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/brands/",
+        "published_at": ""
+      },
+      "tags": [
+        "品牌设计",
+        "DESIGN.md",
+        "设计语言",
+        "AI 设计"
+      ],
+      "image": "wikis/for-ai/brand-design-library/cover.jpg",
+      "image_alt": "品牌设计页面：300 家品牌设计语言与示例界面",
+      "wiki": "wikis/for-ai/brand-design-library/README.md",
+      "archived_at": "2026-12-23T10:14:40+08:00"
+    },
+    {
+      "id": "design-skill-library",
+      "title": "设计Skill实测库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1029 个开源设计 Skill 逐一实测：已排除 34 个有问题项目，238 个标为值得装；支持按场景筛选，也能让 AI 直接读 index.json / cards.jsonl / llms.txt 检索。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/skills/",
+        "published_at": ""
+      },
+      "tags": [
+        "设计 Skill",
+        "开源工具",
+        "Agent Skill",
+        "实测榜单"
+      ],
+      "image": "wikis/for-ai/design-skill-library/cover.jpg",
+      "image_alt": "设计 Skill 库页面：开源设计 Skill 实测榜单",
+      "wiki": "wikis/for-ai/design-skill-library/README.md",
+      "archived_at": "2026-12-23T10:14:30+08:00"
+    },
+    {
+      "id": "motion-library",
+      "title": "100条移动端交互动效",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "100 条移动端交互动效的 60fps 实录，支持 iOS 原生 SwiftUI 与 Expo 双端，66 条可在线试玩，一键复制给 AI 落进 App。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/motion/",
+        "published_at": ""
+      },
+      "tags": [
+        "交互动效",
+        "SwiftUI",
+        "Expo",
+        "60fps"
+      ],
+      "image": "wikis/for-ai/motion-library/cover.jpg",
+      "image_alt": "交互动效页面：100 条 60fps 移动端动效",
+      "wiki": "wikis/for-ai/motion-library/README.md",
+      "archived_at": "2026-12-23T10:14:20+08:00"
+    },
+    {
+      "id": "onboarding-paywalls",
+      "title": "160款App付费墙拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "160 款高收入 App 的引导页与付费墙拆解，1,709 张真机截图，附定价、试用、折扣挽留数据与 FLOW.md，照着就能设计自己的付费墙。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/flows/",
+        "published_at": ""
+      },
+      "tags": [
+        "付费墙",
+        "引导页",
+        "Onboarding",
+        "订阅定价"
+      ],
+      "image": "wikis/for-ai/onboarding-paywalls/cover.jpg",
+      "image_alt": "引导与付费墙页面：160 款 App 真机截图拆解",
+      "wiki": "wikis/for-ai/onboarding-paywalls/README.md",
+      "archived_at": "2026-12-23T10:14:10+08:00"
+    },
+    {
+      "id": "app-store-preflight",
+      "title": "iOS提审红线预检",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "开源的 App Store 提审预检 Skill：本地 0.66 秒扫描 26 条 iOS 拒审红线（11 必拒 / 12 高危 / 3 提醒），零上传，再附 5 件上架前人工核对。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/preflight/",
+        "published_at": ""
+      },
+      "tags": [
+        "App Store",
+        "审核",
+        "过审预检",
+        "开源 Skill"
+      ],
+      "image": "wikis/for-ai/app-store-preflight/cover.jpg",
+      "image_alt": "过审预检页面：26 条 iOS 拒审红线本地扫描",
+      "wiki": "wikis/for-ai/app-store-preflight/README.md",
+      "archived_at": "2026-12-23T10:14:00+08:00"
+    },
+    {
+      "id": "promo-video-library",
+      "title": "视频推广爆款广告拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1,573 条近一年赚钱新品 App 的 TikTok / Reels 爆款 + 1,103 条连投 60–865 天的 Meta 常青广告，逐秒拆解并附原片与 AI 直读 Markdown。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/ads/",
+        "published_at": ""
+      },
+      "tags": [
+        "视频推广",
+        "TikTok",
+        "广告素材",
+        "增长"
+      ],
+      "image": "wikis/for-ai/promo-video-library/cover.jpg",
+      "image_alt": "视频推广页面：TikTok / Reels 爆款与常青广告拆解",
+      "wiki": "wikis/for-ai/promo-video-library/README.md",
+      "archived_at": "2026-12-23T10:13:50+08:00"
+    },
+    {
+      "id": "store-listing-aso",
+      "title": "1000款App商店页拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1000 款头部非游戏 iOS App 的 App Store 商店页拆解：Title / Subtitle、6.9 寸截图与预览视频逐屏分析，附 20+ 品类打法卡与 60 字符命名公式。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/aso/",
+        "published_at": ""
+      },
+      "tags": [
+        "ASO",
+        "商店页",
+        "App Store",
+        "截图设计"
+      ],
+      "image": "wikis/for-ai/store-listing-aso/cover.jpg",
+      "image_alt": "商店页设计 & ASO 页面：1000 款 App 商店页拆解",
+      "wiki": "wikis/for-ai/store-listing-aso/README.md",
+      "archived_at": "2026-12-23T10:13:40+08:00"
+    },
     {
       "id": "six-spacing-guidelines",
       "title": "六份大厂UI间距规范",
@@ -21,7 +237,8 @@
       "image": "wikis/design-spec/six-spacing-guidelines/cover.jpg",
       "image_alt": "六份大厂 UI 间距规范示意：padding 24 / gap 16·8 / radius 24 / 8pt grid",
       "wiki": "wikis/design-spec/six-spacing-guidelines/README.md",
-      "archived_at": "2026-12-23T09:40:46+08:00"
+      "archived_at": "2026-12-23T09:40:46+08:00",
+      "capture": "copy"
     }
   ]
 }

@@ -23,7 +23,7 @@ MARKER = "/*__WIKI_DATA__*/"
 REPO_URL = "https://github.com/Bigmai-1234/AI-information-source"
 
 CSV_HEADER = [
-    "归档时间", "标题", "类别", "简介", "标签",
+    "归档时间", "标题", "类别", "收录方式", "简介", "标签",
     "来源平台", "来源作者", "发布时间", "来源链接", "附图", "Wiki 路径",
 ]
 
@@ -237,6 +237,7 @@ def build() -> dict:
         slug = w.get("category_slug") or (cats_old.get(cat) or {}).get("slug") or "misc"
         w["category"] = cat
         w["category_slug"] = slug
+        w["capture"] = w.get("capture") if w.get("capture") in ("copy", "summary") else "copy"
 
         c = cats_new.setdefault(cat, {"slug": slug, "count": 0, "latest": ""})
         c["count"] += 1
@@ -288,6 +289,7 @@ def build() -> dict:
             src = w.get("source") or {}
             wr.writerow([
                 w.get("archived_at", ""), w.get("title", ""), w.get("category", ""),
+                "综述+链接" if w.get("capture") == "summary" else "原文复制",
                 w.get("summary", ""), " / ".join(w.get("tags") or []),
                 src.get("platform", ""), src.get("author", ""), src.get("published_at", ""),
                 src.get("url", ""), w.get("image", ""), w.get("wiki", ""),

@@ -120,6 +120,7 @@
   .back:hover{border-color:var(--ink); color:var(--ink)}
   .no{font-family:var(--serif); font-style:italic; letter-spacing:.06em; font-size:12.5px; color:var(--ink-2); font-variant-numeric:tabular-nums}
   .pill{display:inline-block; font-size:12px; font-weight:600; letter-spacing:.02em; color:var(--accent); background:var(--accent-soft); padding:2px 10px; border-radius:999px; white-space:nowrap}
+  .pill-soft{color:var(--ink-2); background:var(--paper-2); border:1px solid var(--line); font-weight:500}
   .a-date{color:var(--muted)}
   .a-spacer{flex:1 1 auto}
   .a-tags{display:flex; flex-wrap:wrap; gap:4px 11px; font-size:12px; color:var(--muted)}
@@ -259,6 +260,7 @@
         <button class="back" id="back" type="button">← 列表</button>
         <span class="no" id="a-no">NO. 01</span>
         <span class="pill" id="a-cat"></span>
+        <span class="pill pill-soft" id="a-capture" hidden></span>
         <span class="a-date" id="a-date"></span>
         <span class="a-spacer"></span>
         <span class="a-tags" id="a-tags"></span>
@@ -297,10 +299,16 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T09:51:25+08:00",
+  "generated_at": "2026-12-23T10:08:29+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 1,
+  "total": 10,
   "categories": [
+    {
+      "name": "给 AI 用",
+      "slug": "for-ai",
+      "count": 9,
+      "latest": "2026-12-23"
+    },
     {
       "name": "设计规范",
       "slug": "design-spec",
@@ -309,6 +317,240 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "connect-ai",
+      "title": "把设计数据接进AI",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "Stringers 的接入入口：一条 Skill 安装命令把 52.5 万 App 商业数据、UI 风格、动效、付费墙、广告与 ASO 能力装进 Claude Code / Cursor / Codex，再领一个免费 API Key 解锁全量数据。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/start.html",
+        "published_at": ""
+      },
+      "tags": [
+        "Stringers",
+        "Agent Skill",
+        "API Key",
+        "AI 工作流"
+      ],
+      "image": "wikis/for-ai/connect-ai/cover.jpg",
+      "image_alt": "Stringers 接入页：把设计数据装进你的 AI",
+      "wiki": "wikis/for-ai/connect-ai/README.md",
+      "archived_at": "2026-12-23T10:15:00+08:00",
+      "content_html": "<blockquote><p>代码 AI 帮你写了，做什么、怎么设计、怎么过审，让 Stringers 帮你定。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/start.html\" target=\"_blank\" rel=\"noopener\">stringers.io/start.html<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>Stringers 的 AI 接入页：把选方向、看竞品、挑 UI 风格与动效、拆付费墙、过审预检、写广告等工具线装进 AI 编程助手。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li><strong>数据规模<\/strong>：52.5 万 iOS / 安卓 App 收入档案、1,241 万条商店评论、4 个广告库（Meta / Google / TikTok / Apple）、5,200+ 篇单品拆解。<\/li><li><strong>5 步工作流<\/strong>：找方向与竞品 → 挑 UI 风格与动效 → 抄引导与付费墙 → 过审预检与商店页 ASO → 写推广视频脚本。<\/li><li><strong>两种接入<\/strong>：免登录装 Skill，每天 20 次试查；领 <code>STRINGERS_API_KEY<\/code> 解锁全量 App 数据。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>安装 Skill：<code>npx skills add komako-workshop/stringers<\/code>，或点页面「发给 AI 安装」复制提示词。<\/li><li>装好后直接用大白话提问，例如「帮我找 3 个近 3 个月有新进者赚到钱的赛道，列出头部竞品的估算月收入和差评痛点」。<\/li><li>需要全量数据时在页面「免费领 API Key」，写入 <code>~/.config/stringers/key<\/code>。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>接入页：<a href=\"https://stringers.io/start.html\" target=\"_blank\" rel=\"noopener\">https://stringers.io/start.html<\/a><\/li><\/ul>",
+      "content_text": "代码 AI 帮你写了，做什么、怎么设计、怎么过审，让 Stringers 帮你定。 来源 ：网站 · stringers.io/start.html · 归档分类：给 AI 用（综述） 这是什么 Stringers 的 AI 接入页：把选方向、看竞品、挑 UI 风格与动效、拆付费墙、过审预检、写广告等工具线装进 AI 编程助手。 里面有什么 数据规模 ：52.5 万 iOS / 安卓 App 收入档案、1,241 万条商店评论、4 个广告库（Meta / Google / TikTok / Apple）、5,200+ 篇单品拆解。 5 步工作流 ：找方向与竞品 → 挑 UI 风格与动效 → 抄引导与付费墙 → 过审预检与商店页 ASO → 写推广视频脚本。 两种接入 ：免登录装 Skill，每天 20 次试查；领 STRINGERS_API_KEY 解锁全量 App 数据。 怎么用 安装 Skill： npx skills add komako-workshop/stringers ，或点页面「发给 AI 安装」复制提示词。 装好后直接用大白话提问，例如「帮我找 3 个近 3 个月有新进者赚到钱的赛道，列出头部竞品的估算月收入和差评痛点」。 需要全量数据时在页面「免费领 API Key」，写入 ~/.config/stringers/key 。 链接 接入页： https://stringers.io/start.html"
+    },
+    {
+      "id": "ui-style-library",
+      "title": "452套App界面风格库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "452 套高颜值 App UI 风格，每套配 4 张手机界面预览和一份可复制的 DESIGN.md（配色、字体、组件规范），挑一套就能让 AI 照着做。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/styles/",
+        "published_at": ""
+      },
+      "tags": [
+        "UI 风格",
+        "DESIGN.md",
+        "iOS 设计",
+        "设计系统"
+      ],
+      "image": "wikis/for-ai/ui-style-library/cover.jpg",
+      "image_alt": "UI 风格库页面：452 套 App 界面风格与 DESIGN.md",
+      "wiki": "wikis/for-ai/ui-style-library/README.md",
+      "archived_at": "2026-12-23T10:14:50+08:00",
+      "content_html": "<blockquote><p>452 套高颜值 App 界面 · 挑一套交给 AI 照着做。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/styles/\" target=\"_blank\" rel=\"noopener\">stringers.io/styles/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>按应用类型浏览的 iOS UI 风格库：每套风格给出 4 屏示例界面、色板与 DESIGN.md 设计规范，复制后直接喂给 Claude Code / Cursor / Codex。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>452 套风格，可按浅色 / 深色与极简现代、杂志排版、暗黑仪表、趣味插画、复古拟物、大胆撞色等方向筛选。<\/li><li>每套含 4 张手机界面样张、配色色板与 <code>DESIGN.md<\/code>（字体、圆角、间距、组件规范）。<\/li><li>支持关键词搜索，卡片底部一键「复制给 AI」。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>让 AI 先挑风格：「用 Stringers 帮我挑几套适合这个 App 的 iOS UI 风格，选定后把主界面去 AI 味重做一遍」。<\/li><li>按风格重做界面，或从零搭新 App 时用它统一设计 Token。<\/li><li>也可直接打开某套风格，复制 DESIGN.md 原文。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>风格库：<a href=\"https://stringers.io/styles/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/styles/<\/a><\/li><\/ul>",
+      "content_text": "452 套高颜值 App 界面 · 挑一套交给 AI 照着做。 来源 ：网站 · stringers.io/styles/ · 归档分类：给 AI 用（综述） 这是什么 按应用类型浏览的 iOS UI 风格库：每套风格给出 4 屏示例界面、色板与 DESIGN.md 设计规范，复制后直接喂给 Claude Code / Cursor / Codex。 里面有什么 452 套风格，可按浅色 / 深色与极简现代、杂志排版、暗黑仪表、趣味插画、复古拟物、大胆撞色等方向筛选。 每套含 4 张手机界面样张、配色色板与 DESIGN.md （字体、圆角、间距、组件规范）。 支持关键词搜索，卡片底部一键「复制给 AI」。 怎么用 让 AI 先挑风格：「用 Stringers 帮我挑几套适合这个 App 的 iOS UI 风格，选定后把主界面去 AI 味重做一遍」。 按风格重做界面，或从零搭新 App 时用它统一设计 Token。 也可直接打开某套风格，复制 DESIGN.md 原文。 链接 风格库： https://stringers.io/styles/"
+    },
+    {
+      "id": "brand-design-library",
+      "title": "300家品牌设计语言库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "300 家知名品牌的 DESIGN.md 设计语言：每家配 4 屏中英双语 App 示例、5 枚角色色板与 3 条设计法则，可一键复制给 AI。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/brands/",
+        "published_at": ""
+      },
+      "tags": [
+        "品牌设计",
+        "DESIGN.md",
+        "设计语言",
+        "AI 设计"
+      ],
+      "image": "wikis/for-ai/brand-design-library/cover.jpg",
+      "image_alt": "品牌设计页面：300 家品牌设计语言与示例界面",
+      "wiki": "wikis/for-ai/brand-design-library/README.md",
+      "archived_at": "2026-12-23T10:14:40+08:00",
+      "content_html": "<blockquote><p>300 家知名品牌设计语言 · 挑一套直接复制给 AI。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/brands/\" target=\"_blank\" rel=\"noopener\">stringers.io/brands/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>把 Apple、Linear、Claude、Vogue、National Geographic、Nothing、Herman Miller 等品牌的视觉语言整理成可执行的 DESIGN.md，并配 4 屏跨界独立 App 示例（中英双语）。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>300 家品牌，覆盖科技硬件、开发 &amp; AI、效率工具、生活消费、影音内容、出行等品类。<\/li><li>每家包含：4 屏示例、5 枚角色色板、3 条设计法则、完整规范原文（DESIGN.md）。<\/li><li>支持平铺 / 聚焦导览、搜索、明暗与色系筛选。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>浏览挑中一家后「复制给 AI」，或下载 <code>.md<\/code> 贴进 Claude Code / Cursor。<\/li><li>适合给产品定视觉基调、做品牌感界面，也可作为设计研究参考。<\/li><li>独立设计研究项目，与所提及品牌无隶属关系，商标归各自权利人所有。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>品牌设计：<a href=\"https://stringers.io/brands/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/brands/<\/a><\/li><\/ul>",
+      "content_text": "300 家知名品牌设计语言 · 挑一套直接复制给 AI。 来源 ：网站 · stringers.io/brands/ · 归档分类：给 AI 用（综述） 这是什么 把 Apple、Linear、Claude、Vogue、National Geographic、Nothing、Herman Miller 等品牌的视觉语言整理成可执行的 DESIGN.md，并配 4 屏跨界独立 App 示例（中英双语）。 里面有什么 300 家品牌，覆盖科技硬件、开发 & AI、效率工具、生活消费、影音内容、出行等品类。 每家包含：4 屏示例、5 枚角色色板、3 条设计法则、完整规范原文（DESIGN.md）。 支持平铺 / 聚焦导览、搜索、明暗与色系筛选。 怎么用 浏览挑中一家后「复制给 AI」，或下载 .md 贴进 Claude Code / Cursor。 适合给产品定视觉基调、做品牌感界面，也可作为设计研究参考。 独立设计研究项目，与所提及品牌无隶属关系，商标归各自权利人所有。 链接 品牌设计： https://stringers.io/brands/"
+    },
+    {
+      "id": "design-skill-library",
+      "title": "设计Skill实测库",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1029 个开源设计 Skill 逐一实测：已排除 34 个有问题项目，238 个标为值得装；支持按场景筛选，也能让 AI 直接读 index.json / cards.jsonl / llms.txt 检索。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/skills/",
+        "published_at": ""
+      },
+      "tags": [
+        "设计 Skill",
+        "开源工具",
+        "Agent Skill",
+        "实测榜单"
+      ],
+      "image": "wikis/for-ai/design-skill-library/cover.jpg",
+      "image_alt": "设计 Skill 库页面：开源设计 Skill 实测榜单",
+      "wiki": "wikis/for-ai/design-skill-library/README.md",
+      "archived_at": "2026-12-23T10:14:30+08:00",
+      "content_html": "<blockquote><p>实测好用的开源设计 Skill，挑中直接发给 AI 用。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/skills/\" target=\"_blank\" rel=\"noopener\">stringers.io/skills/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>Stringers 的开源设计 Skill 实测目录：对 1029 个项目逐一安装对比，记录画面效果、复现难度与可信度，并按综合表现排序。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>1029 个开源设计 Skill，已排除 34 个有安装 / 可用性问题的项目；238 个标为「值得装」，另有 985 项「左没装、右装了」同题对照。<\/li><li>分类：界面与网页、动效与 3D、视频、平面与 PPT；支持按交付模式、商用许可（MIT / Apache-2.0 / ISC）等筛选。<\/li><li>机器可读入口：<code>index.json<\/code>、<code>cards.jsonl<\/code>、<code>llms.txt<\/code>，任何能 fetch 的 Agent 都能直接读。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>对 AI 说：「我要给新产品做一个带滚动动效的落地页，用 Stringers 帮我筛一批实测靠谱的设计 Skill，发我对比链接来挑」。<\/li><li>或按当前仓库技术栈，让 AI 筛最对口、没踩雷的 Skill。<\/li><li>实测报告、排除原因与原始对比可在页面逐项点开。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>设计 Skill 库：<a href=\"https://stringers.io/skills/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/skills/<\/a><\/li><\/ul>",
+      "content_text": "实测好用的开源设计 Skill，挑中直接发给 AI 用。 来源 ：网站 · stringers.io/skills/ · 归档分类：给 AI 用（综述） 这是什么 Stringers 的开源设计 Skill 实测目录：对 1029 个项目逐一安装对比，记录画面效果、复现难度与可信度，并按综合表现排序。 里面有什么 1029 个开源设计 Skill，已排除 34 个有安装 / 可用性问题的项目；238 个标为「值得装」，另有 985 项「左没装、右装了」同题对照。 分类：界面与网页、动效与 3D、视频、平面与 PPT；支持按交付模式、商用许可（MIT / Apache-2.0 / ISC）等筛选。 机器可读入口： index.json 、 cards.jsonl 、 llms.txt ，任何能 fetch 的 Agent 都能直接读。 怎么用 对 AI 说：「我要给新产品做一个带滚动动效的落地页，用 Stringers 帮我筛一批实测靠谱的设计 Skill，发我对比链接来挑」。 或按当前仓库技术栈，让 AI 筛最对口、没踩雷的 Skill。 实测报告、排除原因与原始对比可在页面逐项点开。 链接 设计 Skill 库： https://stringers.io/skills/"
+    },
+    {
+      "id": "motion-library",
+      "title": "100条移动端交互动效",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "100 条移动端交互动效的 60fps 实录，支持 iOS 原生 SwiftUI 与 Expo 双端，66 条可在线试玩，一键复制给 AI 落进 App。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/motion/",
+        "published_at": ""
+      },
+      "tags": [
+        "交互动效",
+        "SwiftUI",
+        "Expo",
+        "60fps"
+      ],
+      "image": "wikis/for-ai/motion-library/cover.jpg",
+      "image_alt": "交互动效页面：100 条 60fps 移动端动效",
+      "wiki": "wikis/for-ai/motion-library/README.md",
+      "archived_at": "2026-12-23T10:14:20+08:00",
+      "content_html": "<blockquote><p>100 条移动端交互动效 · 60fps 实录 · iOS 原生 / 双端一键复制给 AI。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/motion/\" target=\"_blank\" rel=\"noopener\">stringers.io/motion/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>真机录制的移动端交互动效库：每条有 60fps 实录、实现代码（SwiftUI 或 Expo）与可复制的 AI 指令。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>100 条动效：可互动 66、卡片与布局 17、抽屉与导航 15、按钮与反馈 15、数字与图表 15。<\/li><li>覆盖 3D 滚轮余额跳动、液态玻璃锁屏数字、液态金属质感、路径动画等。<\/li><li>提供 <code>index.tsv<\/code> 与 <code>catalog.json<\/code> 目录，以及 1× / 0.5× / 0.25× 慢放预览。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>在页面挑一条，点「复制给 AI」贴进 Claude Code / Cursor 实现。<\/li><li>AI 可读取 catalog.json 按分类检索并复用实现。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>交互动效：<a href=\"https://stringers.io/motion/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/motion/<\/a><\/li><\/ul>",
+      "content_text": "100 条移动端交互动效 · 60fps 实录 · iOS 原生 / 双端一键复制给 AI。 来源 ：网站 · stringers.io/motion/ · 归档分类：给 AI 用（综述） 这是什么 真机录制的移动端交互动效库：每条有 60fps 实录、实现代码（SwiftUI 或 Expo）与可复制的 AI 指令。 里面有什么 100 条动效：可互动 66、卡片与布局 17、抽屉与导航 15、按钮与反馈 15、数字与图表 15。 覆盖 3D 滚轮余额跳动、液态玻璃锁屏数字、液态金属质感、路径动画等。 提供 index.tsv 与 catalog.json 目录，以及 1× / 0.5× / 0.25× 慢放预览。 怎么用 在页面挑一条，点「复制给 AI」贴进 Claude Code / Cursor 实现。 AI 可读取 catalog.json 按分类检索并复用实现。 链接 交互动效： https://stringers.io/motion/"
+    },
+    {
+      "id": "onboarding-paywalls",
+      "title": "160款App付费墙拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "160 款高收入 App 的引导页与付费墙拆解，1,709 张真机截图，附定价、试用、折扣挽留数据与 FLOW.md，照着就能设计自己的付费墙。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/flows/",
+        "published_at": ""
+      },
+      "tags": [
+        "付费墙",
+        "引导页",
+        "Onboarding",
+        "订阅定价"
+      ],
+      "image": "wikis/for-ai/onboarding-paywalls/cover.jpg",
+      "image_alt": "引导与付费墙页面：160 款 App 真机截图拆解",
+      "wiki": "wikis/for-ai/onboarding-paywalls/README.md",
+      "archived_at": "2026-12-23T10:14:10+08:00",
+      "content_html": "<blockquote><p>160 款高收入新 App · 1709 屏真机实采。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/flows/\" target=\"_blank\" rel=\"noopener\">stringers.io/flows/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>真实 iOS App 的引导流程（Onboarding）与订阅付费墙（Paywall）案例库，每款附可直接交给 AI 的 <code>FLOW.md<\/code>。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>160 款 App、1,709 张真机截图；支持付费墙 / 引导两条线浏览。<\/li><li>统计：付费墙中位第 6 屏、均 9.9 屏；免费试用 61%、多档位 85%、折扣 / 挽留 34%、差评骂付费墙均 28%。<\/li><li>可按机制筛选：免费试用、多档位、折扣 / 挽留价、退出挽留、试用时间轴、提前弹好评、买量；也可按品类、月入、7 天增速、反噬率筛选。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>对 AI 说：「查 3 款高收入同类 App 的付费墙和差评反噬率，帮我设计一套引导页和订阅定价」。<\/li><li>选 2–3 款并排对比，避开高反噬套路。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>引导与付费墙：<a href=\"https://stringers.io/flows/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/flows/<\/a><\/li><\/ul>",
+      "content_text": "160 款高收入新 App · 1709 屏真机实采。 来源 ：网站 · stringers.io/flows/ · 归档分类：给 AI 用（综述） 这是什么 真实 iOS App 的引导流程（Onboarding）与订阅付费墙（Paywall）案例库，每款附可直接交给 AI 的 FLOW.md 。 里面有什么 160 款 App、1,709 张真机截图；支持付费墙 / 引导两条线浏览。 统计：付费墙中位第 6 屏、均 9.9 屏；免费试用 61%、多档位 85%、折扣 / 挽留 34%、差评骂付费墙均 28%。 可按机制筛选：免费试用、多档位、折扣 / 挽留价、退出挽留、试用时间轴、提前弹好评、买量；也可按品类、月入、7 天增速、反噬率筛选。 怎么用 对 AI 说：「查 3 款高收入同类 App 的付费墙和差评反噬率，帮我设计一套引导页和订阅定价」。 选 2–3 款并排对比，避开高反噬套路。 链接 引导与付费墙： https://stringers.io/flows/"
+    },
+    {
+      "id": "app-store-preflight",
+      "title": "iOS提审红线预检",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "开源的 App Store 提审预检 Skill：本地 0.66 秒扫描 26 条 iOS 拒审红线（11 必拒 / 12 高危 / 3 提醒），零上传，再附 5 件上架前人工核对。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/preflight/",
+        "published_at": ""
+      },
+      "tags": [
+        "App Store",
+        "审核",
+        "过审预检",
+        "开源 Skill"
+      ],
+      "image": "wikis/for-ai/app-store-preflight/cover.jpg",
+      "image_alt": "过审预检页面：26 条 iOS 拒审红线本地扫描",
+      "wiki": "wikis/for-ai/app-store-preflight/README.md",
+      "archived_at": "2026-12-23T10:14:00+08:00",
+      "content_html": "<blockquote><p>本地 0.66 秒扫 26 条 iOS 拒审红线 · 免费开源零上传。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/preflight/\" target=\"_blank\" rel=\"noopener\">stringers.io/preflight/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p><code>komako-workshop/stringers<\/code> 里的开源预检 Skill：提审前在本地扫描 SwiftUI / Expo / React Native / Flutter 项目，对照 26 条高频拒审红线给出问题与最小改动方案。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>26 条红线：11 必拒、12 高危、3 提醒；覆盖隐私清单、外部 AI 声明、Sign in with Apple、账号注销、恢复购买等。<\/li><li>纯本地只读，源码不上传；官方实测 877 个文件用时 0.66 秒，确定性扫描不靠 AI 猜。<\/li><li>支持提审前自查、被拒后排查并起草申诉信；也可用单文件离线脚本运行。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>装好 Skill 后说：「用 Stringers 帮我做一下 App Store 提审预检」。<\/li><li>被拒时把拒审邮件贴给 AI：「这是苹果拒审邮件，用 Stringers 排查代码并起草申诉信」。<\/li><li>单文件脚本：<code>stringer-preflight .<\/code>；安装见页面 curl 命令。<\/li><li>上架前最后 5 件人工事：沙盒购买与恢复购买、演示账号、原创价值、截图与当前构建一致、隐私与支持链接无痕可打开。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>过审预检：<a href=\"https://stringers.io/preflight/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/preflight/<\/a><\/li><li>开源仓库：<a href=\"https://github.com/komako-workshop/stringers\" target=\"_blank\" rel=\"noopener\">https://github.com/komako-workshop/stringers<\/a><\/li><\/ul>",
+      "content_text": "本地 0.66 秒扫 26 条 iOS 拒审红线 · 免费开源零上传。 来源 ：网站 · stringers.io/preflight/ · 归档分类：给 AI 用（综述） 这是什么 komako-workshop/stringers 里的开源预检 Skill：提审前在本地扫描 SwiftUI / Expo / React Native / Flutter 项目，对照 26 条高频拒审红线给出问题与最小改动方案。 里面有什么 26 条红线：11 必拒、12 高危、3 提醒；覆盖隐私清单、外部 AI 声明、Sign in with Apple、账号注销、恢复购买等。 纯本地只读，源码不上传；官方实测 877 个文件用时 0.66 秒，确定性扫描不靠 AI 猜。 支持提审前自查、被拒后排查并起草申诉信；也可用单文件离线脚本运行。 怎么用 装好 Skill 后说：「用 Stringers 帮我做一下 App Store 提审预检」。 被拒时把拒审邮件贴给 AI：「这是苹果拒审邮件，用 Stringers 排查代码并起草申诉信」。 单文件脚本： stringer-preflight . ；安装见页面 curl 命令。 上架前最后 5 件人工事：沙盒购买与恢复购买、演示账号、原创价值、截图与当前构建一致、隐私与支持链接无痕可打开。 链接 过审预检： https://stringers.io/preflight/ 开源仓库： https://github.com/komako-workshop/stringers"
+    },
+    {
+      "id": "promo-video-library",
+      "title": "视频推广爆款广告拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1,573 条近一年赚钱新品 App 的 TikTok / Reels 爆款 + 1,103 条连投 60–865 天的 Meta 常青广告，逐秒拆解并附原片与 AI 直读 Markdown。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/ads/",
+        "published_at": ""
+      },
+      "tags": [
+        "视频推广",
+        "TikTok",
+        "广告素材",
+        "增长"
+      ],
+      "image": "wikis/for-ai/promo-video-library/cover.jpg",
+      "image_alt": "视频推广页面：TikTok / Reels 爆款与常青广告拆解",
+      "wiki": "wikis/for-ai/promo-video-library/README.md",
+      "archived_at": "2026-12-23T10:13:50+08:00",
+      "content_html": "<blockquote><p>1,573 条社媒爆款 · 1,103 条常青广告 · 挑一条交给 AI 照着写脚本。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/ads/\" target=\"_blank\" rel=\"noopener\">stringers.io/ads/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>面向 App 推广的视频素材库：社媒自然流爆款与长期买量广告逐秒拆解，给出开头钩子、分镜与可复用脚本。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>社媒轨：1,573 条近一年上架、月入 ≥ $20K 非游戏新品的 TikTok / Reels ≥10 万播放内容；支持「最值得仿 493 / 小号起量 681 / 无需出镜 606 / 图文轮播」等筛选。<\/li><li>买量轨：1,103 条月入 ≥ $10K、连投 60–865 天的 Meta 广告；支持社媒 / 广告切换与关键词搜索。<\/li><li>每条附原片、逐秒拆解与 AI 直读 Markdown。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>写自然流脚本：「按我当前项目筛 3 条无需出镜、可抄度高的 TikTok 爆款并细读拆解，写 1 套今天就能录屏开拍的脚本 + 3 个前 3 秒钩子」。<\/li><li>对标常青广告：「找 3 条我品类连投 180 天以上的买量广告拆解，提炼核心说服逻辑并出一版可拍脚本」。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>视频推广：<a href=\"https://stringers.io/ads/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/ads/<\/a><\/li><\/ul>",
+      "content_text": "1,573 条社媒爆款 · 1,103 条常青广告 · 挑一条交给 AI 照着写脚本。 来源 ：网站 · stringers.io/ads/ · 归档分类：给 AI 用（综述） 这是什么 面向 App 推广的视频素材库：社媒自然流爆款与长期买量广告逐秒拆解，给出开头钩子、分镜与可复用脚本。 里面有什么 社媒轨：1,573 条近一年上架、月入 ≥ $20K 非游戏新品的 TikTok / Reels ≥10 万播放内容；支持「最值得仿 493 / 小号起量 681 / 无需出镜 606 / 图文轮播」等筛选。 买量轨：1,103 条月入 ≥ $10K、连投 60–865 天的 Meta 广告；支持社媒 / 广告切换与关键词搜索。 每条附原片、逐秒拆解与 AI 直读 Markdown。 怎么用 写自然流脚本：「按我当前项目筛 3 条无需出镜、可抄度高的 TikTok 爆款并细读拆解，写 1 套今天就能录屏开拍的脚本 + 3 个前 3 秒钩子」。 对标常青广告：「找 3 条我品类连投 180 天以上的买量广告拆解，提炼核心说服逻辑并出一版可拍脚本」。 链接 视频推广： https://stringers.io/ads/"
+    },
+    {
+      "id": "store-listing-aso",
+      "title": "1000款App商店页拆解",
+      "category": "给 AI 用",
+      "category_slug": "for-ai",
+      "summary": "1000 款头部非游戏 iOS App 的 App Store 商店页拆解：Title / Subtitle、6.9 寸截图与预览视频逐屏分析，附 20+ 品类打法卡与 60 字符命名公式。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Stringers 什么值得做",
+        "url": "https://stringers.io/aso/",
+        "published_at": ""
+      },
+      "tags": [
+        "ASO",
+        "商店页",
+        "App Store",
+        "截图设计"
+      ],
+      "image": "wikis/for-ai/store-listing-aso/cover.jpg",
+      "image_alt": "商店页设计 & ASO 页面：1000 款 App 商店页拆解",
+      "wiki": "wikis/for-ai/store-listing-aso/README.md",
+      "archived_at": "2026-12-23T10:13:40+08:00",
+      "content_html": "<blockquote><p>1000 款赚钱 App 商店页 · 覆盖 24 个品类逐屏拆解。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：网站 · <a href=\"https://stringers.io/aso/\" target=\"_blank\" rel=\"noopener\">stringers.io/aso/<\/a> · 归档分类：给 AI 用（综述）<\/p>\n<h2>这是什么<\/h2>\n<p>头部赚钱 App 的 App Store 商店页案例库：从标题、副标题到 6.9 寸截图逐屏拆解，提炼可直接复用的 ASO 与视觉套路。<\/p>\n<h2>里面有什么<\/h2>\n<ul><li>1,000 款非游戏 iOS App、24 个品类；可按「月入 ≥$100K 788 / 近 1 年新锐 89 / 含预览视频 143 / 深色视觉 238」筛选，也支持按分类、评分、新锐度排序。<\/li><li>每款含 Title / Subtitle、关键词、6.9 寸全套截图与逐屏拆解。<\/li><li>提炼 22 张平行打法卡与 60 字符命名公式；可让 AI 直接渲染 1290×2796 无透明通道 PNG 商店图。<\/li><\/ul>\n<h2>怎么用<\/h2>\n<ul><li>生成商店图：「参考同类 3 款高收入 App 的截图与 Title/Subtitle 拆解，帮我重写 30 字标题 / 副标题 / 关键词，并渲染 5 张 1290×2796 商店图」。<\/li><li>诊断现状：对照 60 字符配额公式与伪套路清单，诊断标题、副标题和前 3 屏截图的转化短板。<\/li><\/ul>\n<h2>链接<\/h2>\n<ul><li>商店页设计 &amp; ASO：<a href=\"https://stringers.io/aso/\" target=\"_blank\" rel=\"noopener\">https://stringers.io/aso/<\/a><\/li><\/ul>",
+      "content_text": "1000 款赚钱 App 商店页 · 覆盖 24 个品类逐屏拆解。 来源 ：网站 · stringers.io/aso/ · 归档分类：给 AI 用（综述） 这是什么 头部赚钱 App 的 App Store 商店页案例库：从标题、副标题到 6.9 寸截图逐屏拆解，提炼可直接复用的 ASO 与视觉套路。 里面有什么 1,000 款非游戏 iOS App、24 个品类；可按「月入 ≥$100K 788 / 近 1 年新锐 89 / 含预览视频 143 / 深色视觉 238」筛选，也支持按分类、评分、新锐度排序。 每款含 Title / Subtitle、关键词、6.9 寸全套截图与逐屏拆解。 提炼 22 张平行打法卡与 60 字符命名公式；可让 AI 直接渲染 1290×2796 无透明通道 PNG 商店图。 怎么用 生成商店图：「参考同类 3 款高收入 App 的截图与 Title/Subtitle 拆解，帮我重写 30 字标题 / 副标题 / 关键词，并渲染 5 张 1290×2796 商店图」。 诊断现状：对照 60 字符配额公式与伪套路清单，诊断标题、副标题和前 3 屏截图的转化短板。 链接 商店页设计 & ASO： https://stringers.io/aso/"
+    },
     {
       "id": "six-spacing-guidelines",
       "title": "六份大厂UI间距规范",
@@ -330,6 +572,7 @@ const DATA = {
       "image_alt": "六份大厂 UI 间距规范示意：padding 24 / gap 16·8 / radius 24 / 8pt grid",
       "wiki": "wikis/design-spec/six-spacing-guidelines/README.md",
       "archived_at": "2026-12-23T09:40:46+08:00",
+      "capture": "copy",
       "content_html": "<blockquote><p>AI 写的组件为啥总有股廉价感？间距全靠蒙。<\/p><\/blockquote>\n<p><strong>来源<\/strong>：X · <a href=\"https://x.com/awe0_io/status/2135199064694378872\" target=\"_blank\" rel=\"noopener\">@awe0_io（阿零）<\/a> · 2026-12-22<br><strong>归档<\/strong>：2026-12-23 · 分类：设计规范<\/p>\n<h2>原文<\/h2>\n<p>AI 写的组件为啥总有股廉价感？间距全靠蒙。<\/p>\n<p>6 份大厂间距规范，丢给它 👇<\/p>\n<ol><li>苹果 <a href=\"https://developer.apple.com/design/human-interface-guidelines/layout\" target=\"_blank\" rel=\"noopener\">https://developer.apple.com/design/human-interface-guidelines/layout<\/a><\/li><li>谷歌 <a href=\"https://m3.material.io/foundations/layout/grids-spacing/spacing\" target=\"_blank\" rel=\"noopener\">https://m3.material.io/foundations/layout/grids-spacing/spacing<\/a><\/li><li>微软 <a href=\"https://fluent2.microsoft.design/layout\" target=\"_blank\" rel=\"noopener\">https://fluent2.microsoft.design/layout<\/a><\/li><li>IBM <a href=\"https://carbondesignsystem.com/building-blocks/foundations/spacing/overview\" target=\"_blank\" rel=\"noopener\">https://carbondesignsystem.com/building-blocks/foundations/spacing/overview<\/a><\/li><li>Atlassian <a href=\"https://atlassian.design/foundations/spacing\" target=\"_blank\" rel=\"noopener\">https://atlassian.design/foundations/spacing<\/a><\/li><li>蚂蚁 <a href=\"https://ant.design/docs/spec/layout-cn\" target=\"_blank\" rel=\"noopener\">https://ant.design/docs/spec/layout-cn<\/a><\/li><\/ol>\n<p>先收藏<\/p>\n<h2>六份规范速查<\/h2>\n<div class=\"table-wrap\"><table><thead><tr><th>#<\/th><th>规范<\/th><th>核心规则<\/th><th>入口<\/th><\/tr><\/thead><tbody><tr><td>1<\/td><td>苹果 HIG · Layout<\/td><td>安全区域、布局边距与多尺寸适配<\/td><td><a href=\"https://developer.apple.com/design/human-interface-guidelines/layout\" target=\"_blank\" rel=\"noopener\">apple<\/a><\/td><\/tr><tr><td>2<\/td><td>谷歌 Material 3 · Grids &amp; spacing<\/td><td>栅格与间距的规则与度量<\/td><td><a href=\"https://m3.material.io/foundations/layout/grids-spacing/spacing\" target=\"_blank\" rel=\"noopener\">m3<\/a><\/td><\/tr><tr><td>3<\/td><td>微软 Fluent 2 · Layout<\/td><td>4px 基准单位；间距阶梯 0–56px（含 2 / 6 / 10 修正值）<\/td><td><a href=\"https://fluent2.microsoft.design/layout\" target=\"_blank\" rel=\"noopener\">fluent2<\/a><\/td><\/tr><tr><td>4<\/td><td>IBM Carbon · Spacing<\/td><td>2 / 4 / 8 的倍数；<code>$spacing-01<\/code>…<code>$spacing-13<\/code> 共 13 档（2–160px）<\/td><td><a href=\"https://carbondesignsystem.com/building-blocks/foundations/spacing/overview\" target=\"_blank\" rel=\"noopener\">carbon<\/a><\/td><\/tr><tr><td>5<\/td><td>Atlassian · Spacing<\/td><td>8px 基准单位；<code>space.100<\/code>=8px、<code>space.200<\/code>=16px，最高 80px<\/td><td><a href=\"https://atlassian.design/foundations/spacing\" target=\"_blank\" rel=\"noopener\">atlassian<\/a><\/td><\/tr><tr><td>6<\/td><td>蚂蚁 Ant Design · 布局<\/td><td>8 倍数网格基数、24 栅格、1440 画板<\/td><td><a href=\"https://ant.design/docs/spec/layout-cn\" target=\"_blank\" rel=\"noopener\">ant<\/a><\/td><\/tr><\/tbody><\/table><\/div>\n<h2>怎么用<\/h2>\n<ul><li>写提示词时直接点名规范，例如「按 Atlassian 8px 间距体系，卡片 padding 24、元素 gap 8/16」。<\/li><li>把对应规范的链接或上表规则丢给 AI，让间距从「凭感觉」变成「查表」。<\/li><li>六套体系都落在 4 / 8px 网格上：先定一个基准单位，再选一套阶梯。<\/li><\/ul>",
       "content_text": "AI 写的组件为啥总有股廉价感？间距全靠蒙。 来源 ：X · @awe0_io（阿零） · 2026-12-22 归档 ：2026-12-23 · 分类：设计规范 原文 AI 写的组件为啥总有股廉价感？间距全靠蒙。 6 份大厂间距规范，丢给它 👇 苹果 https://developer.apple.com/design/human-interface-guidelines/layout 谷歌 https://m3.material.io/foundations/layout/grids-spacing/spacing 微软 https://fluent2.microsoft.design/layout IBM https://carbondesignsystem.com/building-blocks/foundations/spacing/overview Atlassian https://atlassian.design/foundations/spacing 蚂蚁 https://ant.design/docs/spec/layout-cn 先收藏 六份规范速查 # 规范 核心规则 入口 1 苹果 HIG · Layout 安全区域、布局边距与多尺寸适配 apple 2 谷歌 Material 3 · Grids & spacing 栅格与间距的规则与度量 m3 3 微软 Fluent 2 · Layout 4px 基准单位；间距阶梯 0–56px（含 2 / 6 / 10 修正值） fluent2 4 IBM Carbon · Spacing 2 / 4 / 8 的倍数； $spacing-01 … $spacing-13 共 13 档（2–160px） carbon 5 Atlassian · Spacing 8px 基准单位； space.100 =8px、 space.200 =16px，最高 80px atlassian 6 蚂蚁 Ant Design · 布局 8 倍数网格基数、24 栅格、1440 画板 ant 怎么用 写提示词时直接点名规范，例如「按 Atlassian 8px 间距体系，卡片 padding 24、元素 gap 8/16」。 把对应规范的链接或上表规则丢给 AI，让间距从「凭感觉」变成「查表」。 六套体系都落在 4 / 8px 网格上：先定一个基准单位，再选一套阶梯。"
     }
@@ -430,6 +673,13 @@ function renderReader() {
 
   $("#a-no").textContent = "NO. " + no;
   $("#a-cat").textContent = w.category || "";
+  const capEl = $("#a-capture");
+  const isSummary = w.capture === "summary";
+  capEl.textContent = isSummary ? "综述 · 仅记链接" : "原文复制";
+  capEl.title = isSummary
+    ? "来源为网站或 GitHub 仓库：只写综述并记录原链接"
+    : "来源为播客、推文或自媒体文章：复制信息原文";
+  capEl.hidden = false;
   $("#a-date").textContent = "归档于 " + fmtDate(w.archived_at);
   $("#a-title").textContent = w.title || "";
   $("#a-summary").textContent = w.summary || "";

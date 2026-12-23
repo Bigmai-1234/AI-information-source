@@ -13,6 +13,9 @@ Spec fields:
     category_slug  folder name, e.g. "design-spec" (auto-derived when omitted)
     slug           entry folder name (auto-derived from title when omitted)
     summary        one or two sentences shown on the card
+    capture        "copy" (default) for podcasts / tweets / self-media posts whose
+                   content is copied, or "summary" for websites / GitHub repos
+                   (write a review and record the link only)
     source         {platform, url, author, published_at}
     tags           [..]
     image          {path, alt} or "path"   (at most one image -> cover.*)
@@ -95,6 +98,9 @@ def main() -> None:
 
     category = (spec.get("category") or "未分类").strip()
     summary = (spec.get("summary") or "").strip()
+    capture = (spec.get("capture") or "copy").strip()
+    if capture not in ("copy", "summary"):
+        raise SystemExit('spec.capture must be "copy" or "summary"')
     src = spec.get("source") or {}
     if not src.get("url"):
         raise SystemExit("spec.source.url is required")
@@ -147,6 +153,7 @@ def main() -> None:
     if src.get("published_at"):
         fm.append(f"published: {src['published_at']}")
     fm.append(f"archived: {archived_at}")
+    fm.append(f"capture: {capture}")
     if spec.get("tags"):
         fm.append("tags: [" + ", ".join(spec["tags"]) + "]")
     if image_rel:
@@ -165,6 +172,7 @@ def main() -> None:
         "category": category,
         "category_slug": cat_slug,
         "summary": summary,
+        "capture": capture,
         "source": {
             "platform": src.get("platform", ""),
             "author": src.get("author", ""),
@@ -185,6 +193,7 @@ def main() -> None:
     # ---- rebuild --------------------------------------------------------- #
     payload = build_index.build()
     print(f"✓ wiki    : {title} ({len(title)} chars)")
+    print(f"✓ capture : {capture}")
     print(f"✓ folder  : wikis/{cat_slug}/{slug}/")
     print(f"✓ cover   : {image_rel or '(none)'}")
     print(f"✓ index   : {payload['total']} wiki(s) / {len(payload['categories'])} category(ies)")

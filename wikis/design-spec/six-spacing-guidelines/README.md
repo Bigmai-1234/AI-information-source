@@ -5,6 +5,7 @@ source: https://x.com/awe0_io/status/2135199064694378872
 author: 阿零 @awe0_io
 published: 2026-12-22T10:21:41+08:00
 archived: 2026-12-23T09:40:46+08:00
+capture: copy
 tags: [间距规范, 设计系统, AI 前端]
 image: cover.jpg
 ---

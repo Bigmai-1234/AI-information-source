@@ -18,10 +18,13 @@
 ## 收录规则
 
 - **标题**：10 字左右的内容概述，如「六份大厂UI间距规范」。
-- **正文**：极简，只保留原文与关键信息（速查表 / 步骤 / 结论）。
+- **收录方式**（按来源类型二选一）：
+  - **原文复制**（`capture: "copy"`）：来源是播客、推文、自媒体文章时，复制原文信息与关键内容。
+  - **综述 + 链接**（`capture: "summary"`）：来源是网站、GitHub 仓库地址时，不搬原文，只写综述（是什么 / 里面有什么 / 怎么用）并记录原链接。
+- **正文**：极简，速查表 / 步骤 / 结论，只保留最有用的信息。
 - **附图**：每条 wiki 最多一张，放条目目录下，命名 `cover.jpg|png|webp|gif`。
 - **来源**：保留原始链接、作者与发布时间。
-- **一次更新，一次同步**：每新增或修改一条 wiki，单独 commit 并 push。
+- **一次更新，一次同步**：每次收录（可含多条）完成后单独 commit 并 push。
 
 ## 新增一条 wiki
 
@@ -51,6 +54,7 @@ wikis/<category_slug>/<slug>/
   "category": "设计规范",
   "category_slug": "design-spec",
   "slug": "six-spacing-guidelines",
+  "capture": "copy",
   "summary": "AI 写的组件常显得廉价，根源之一是间距全靠猜。这条帖子整理了六套大厂设计系统的间距规范，是给 AI 生成 UI 时的现成约束清单。",
   "source": {
     "platform": "X",
@@ -74,6 +78,7 @@ wikis/<category_slug>/<slug>/
 | `id` / `slug` | 条目唯一标识，也是文件夹名 |
 | `title` | 10 字左右的内容概述 |
 | `category` / `category_slug` | 类别显示名 / 归档文件夹名 |
+| `capture` | 收录方式：`copy` 原文复制（播客/推文/自媒体） · `summary` 综述+链接（网站/GitHub 仓库） |
 | `summary` | 简介（卡片与搜索结果中展示） |
 | `source` | `platform` 平台 · `author` 作者 · `url` 原始链接 · `published_at` 发布时间 |
 | `tags` | 标签数组 |
@@ -91,10 +96,12 @@ wikis/<category_slug>/<slug>/
 │   ├── wikis.csv           # 同内容 CSV，便于表格查看
 │   └── categories.json     # 类别 → 文件夹映射
 ├── wikis/
-│   └── design-spec/
-│       └── six-spacing-guidelines/
-│           ├── README.md
-│           └── cover.jpg
+│   ├── design-spec/
+│   │   └── six-spacing-guidelines/
+│   │       ├── README.md
+│   │       └── cover.jpg
+│   └── for-ai/              # 给 AI 用（Stringers 九个页面，综述 + 链接）
+│       └── <slug>/{README.md, cover.jpg}
 └── tools/
     ├── add_wiki.py         # 新增 / 更新一条 wiki 并重建
     ├── build_index.py      # 由记录表重建 index.html、CSV、类目
