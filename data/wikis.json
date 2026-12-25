@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T10:08:00+08:00",
+  "updated_at": "2026-12-25T10:12:20+08:00",
   "wikis": [
+    {
+      "id": "minimax-h3-fl2va-workflow",
+      "title": "MiniMaxH3视频工作流",
+      "category": "AI 工程",
+      "category_slug": "ai-engineering",
+      "summary": "ComfyUI 版 MiniMax H3 首尾帧音视频生成工作流：pi-H3 2/4 步加速、Sol 稀疏注意力 + DWD 解码，RTX 3060 12GB 实测可跑，含 1.0 / 1.5 两代 json。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "pixelaigc",
+        "url": "https://github.com/pixelaigc/ComfyUI-MiniMax-H3-pi-H3-Workflow",
+        "published_at": "2026-11-23"
+      },
+      "tags": [
+        "ComfyUI",
+        "MiniMax H3",
+        "视频生成",
+        "音视频同步",
+        "pi-H3",
+        "工作流",
+        "本地部署"
+      ],
+      "image": "wikis/ai-engineering/minimax-h3-fl2va-workflow/cover.jpg",
+      "image_alt": "pi-H3 ComfyUI 工作流总览",
+      "wiki": "wikis/ai-engineering/minimax-h3-fl2va-workflow/README.md",
+      "archived_at": "2026-12-25T10:11:00+08:00"
+    },
     {
       "id": "drama-heroine-face-prompts",
       "title": "短剧女主脸与色系提示词",

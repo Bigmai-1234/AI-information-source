@@ -1,4 +1,9 @@
 {
+  "AI 工程": {
+    "slug": "ai-engineering",
+    "count": 4,
+    "latest": "2026-12-25"
+  },
   "提示词素材": {
     "slug": "prompt-library",
     "count": 1,
@@ -17,11 +22,6 @@
   "前端动效": {
     "slug": "frontend-motion",
     "count": 1,
-    "latest": "2026-12-23"
-  },
-  "AI 工程": {
-    "slug": "ai-engineering",
-    "count": 3,
     "latest": "2026-12-23"
   },
   "教育学习": {
