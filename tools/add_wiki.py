@@ -102,8 +102,8 @@ def main() -> None:
     if capture not in ("copy", "summary"):
         raise SystemExit('spec.capture must be "copy" or "summary"')
     src = spec.get("source") or {}
-    if not src.get("url"):
-        raise SystemExit("spec.source.url is required")
+    if not src.get("url") and not (src.get("platform") or src.get("author")):
+        raise SystemExit("spec.source.url is required (or set platform/author for text material)")
 
     cats = json.loads(CATS_JSON.read_text(encoding="utf-8")) if CATS_JSON.exists() else {}
     cat_slug = resolve_category_slug(category, spec.get("category_slug"), cats)
