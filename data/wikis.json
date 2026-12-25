@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-23T14:36:04+08:00",
+  "updated_at": "2026-12-25T08:59:18+08:00",
   "wikis": [
+    {
+      "id": "stickman-video-director",
+      "title": "火柴人视频导演技能",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "一个免费开源的 AI Agent 技能：把任意主题、文章或脚本变成本地渲染的 2D 火柴人/白板动画短视频，20 种风格、内置 890+ 音效配乐、配音字幕齐全，三款纯代码风格零 API 成本。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "doorlessai",
+        "url": "https://github.com/doorlessai/stickman-video-director",
+        "published_at": "2026-08-03"
+      },
+      "tags": [
+        "短视频",
+        "动画生成",
+        "AgentSkill",
+        "ffmpeg",
+        "开源",
+        "TTS"
+      ],
+      "image": "wikis/visual-explainer/stickman-video-director/cover.jpg",
+      "image_alt": "Stickman Video Director 仓库封面",
+      "wiki": "wikis/visual-explainer/stickman-video-director/README.md",
+      "archived_at": "2026-12-25T08:58:00+08:00"
+    },
     {
       "id": "pubmed-search-skill",
       "title": "PubMed检索技能",

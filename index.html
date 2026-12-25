@@ -299,9 +299,9 @@
 
 <script>
 const DATA = {
-  "generated_at": "2026-12-23T14:36:04+08:00",
+  "generated_at": "2026-12-25T08:59:18+08:00",
   "repo": "https://github.com/Bigmai-1234/AI-information-source",
-  "total": 26,
+  "total": 27,
   "categories": [
     {
       "name": "给 AI 用",
@@ -324,8 +324,8 @@ const DATA = {
     {
       "name": "可视化讲解",
       "slug": "visual-explainer",
-      "count": 2,
-      "latest": "2026-12-23"
+      "count": 3,
+      "latest": "2026-12-25"
     },
     {
       "name": "教育学习",
@@ -347,6 +347,34 @@ const DATA = {
     }
   ],
   "wikis": [
+    {
+      "id": "stickman-video-director",
+      "title": "火柴人视频导演技能",
+      "category": "可视化讲解",
+      "category_slug": "visual-explainer",
+      "summary": "一个免费开源的 AI Agent 技能：把任意主题、文章或脚本变成本地渲染的 2D 火柴人/白板动画短视频，20 种风格、内置 890+ 音效配乐、配音字幕齐全，三款纯代码风格零 API 成本。",
+      "capture": "summary",
+      "source": {
+        "platform": "GitHub",
+        "author": "doorlessai",
+        "url": "https://github.com/doorlessai/stickman-video-director",
+        "published_at": "2026-08-03"
+      },
+      "tags": [
+        "短视频",
+        "动画生成",
+        "AgentSkill",
+        "ffmpeg",
+        "开源",
+        "TTS"
+      ],
+      "image": "wikis/visual-explainer/stickman-video-director/cover.jpg",
+      "image_alt": "Stickman Video Director 仓库封面",
+      "wiki": "wikis/visual-explainer/stickman-video-director/README.md",
+      "archived_at": "2026-12-25T08:58:00+08:00",
+      "content_html": "<p><strong>是什么<\/strong>：一个 MIT 开源、免费的 AI Agent Skill（<code>directing-stickman-videos<\/code>），适配 Claude Code、OpenAI Codex、Cursor、OpenCode、Antigravity 等能读写文件并执行命令的编程 Agent。给一段主题、笔记、文章或链接，它就能在本地产出一条配音、字幕、音效齐全的 2D 火柴人 / 白板手绘动画 MP4，面向无脸 YouTube、Shorts、TikTok。<\/p>\n<p><strong>两套引擎<\/strong><\/p>\n<div class=\"table-wrap\"><table><thead><tr><th>引擎<\/th><th>风格<\/th><th>做法<\/th><\/tr><\/thead><tbody><tr><td>Model Engine（A1–A10）<\/td><td>经典黑白、现代波普、史前洞穴、温馨叙事、历史卡通、琥珀黑色电影、1930s 橡皮管、吉卜力水粉、体素沙盒、纸质定格<\/td><td>先用文本/生图模型出分镜和画面提示词，再逐镜头生成片段后剪辑<\/td><\/tr><tr><td>Code Engine（B1–B10）<\/td><td>极简线稿（Casually Explained 风格）、彩色手绘、复古 CRT 电视、生存惊悚、头像讲解、梗图故事、像素剧场、希腊神话、白板逐笔手绘、日常切片<\/td><td>Agent 写 Python/Canvas 程序化动画代码，本地 <code>ffmpeg<\/code> 直接渲染 1080p 成片<\/td><\/tr><\/tbody><\/table><\/div>\n<p>Code Engine 的 <strong>B3 复古 CRT、B7 像素剧场、B9 白板手绘<\/strong> 三种风格纯代码逐帧绘制，<strong>零图像/视频生成 API 调用<\/strong>。<\/p>\n<p><strong>内置能力<\/strong><\/p>\n<ul><li>20 种视觉风格，原生支持 16:9 长视频与 9:16 竖屏短视频<\/li><li>自带 890+ 条已授权音频（774 个音效/转场、31 首配乐、85 个过场短音）<\/li><li>自带 storytelling 心理学套路：3 秒钩子、视觉隐喻、反应镜头与喜剧停顿<\/li><li>20 秒有声预览关卡：先出脚本/分镜并渲染 20 秒试看，确认节奏与风格后再生成长片<\/li><li>发布套件：一次生成缩略图、标题、简介、置顶评论，支持跨风格混搭（如 B8 画面配 B7 像素缩略图）<\/li><li>数据：★ 13,687 / fork 2,246 / MIT / 主力 Python，创建于 2026-08-03、最近更新 2026-12-24，仓库约 1GB、3,529 个文件，内置 <code>llms.txt<\/code> 与中文 CHANGELOG<\/li><\/ul>\n<p><strong>怎么用<\/strong><\/p>\n<pre><code>npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos\n# 或对 Agent 说：Install https://github.com/doorlessai/stickman-video-director and read SKILL.md<\/code><\/pre>\n<p>之后按风格发一条提示词即可，例如：<\/p>\n<pre><code>Use Code Engine (B) to turn the following topic or article into an engaging stickman video:\n[粘贴文章/链接/选题]\nRequirements: 16:9 landscape, 8 minutes, style B1 &quot;Minimal Line Art,&quot; with voiceover, captions, and sound effects.\nFirst check local image generation and rendering tools. Then give me a full script and a 20-second voiced preview; after I approve both, prepare assets, write code, and render the full video locally.<\/code><\/pre>\n<p><strong>成本与边界<\/strong>：技能本身免费可商用、零遥测、本地运行（需 Python 3、Node.js、ffmpeg）；成本来自所选 Agent 订阅与第三方生图/配音 API（Gemini、ElevenLabs 等）或 Model Engine 的视频平台额度；无需高配 GPU，也能免编程使用。作者同期还开源了 3D/WebGL 模板引擎 <code>doorlessai/explainer-video<\/code>（100 个确定性模板，同样零 API 成本）。<\/p>\n<p><strong>链接<\/strong>：仓库 <a href=\"https://github.com/doorlessai/stickman-video-director\" target=\"_blank\" rel=\"noopener\">https://github.com/doorlessai/stickman-video-director<\/a> ｜ 展示页 <a href=\"https://doorlessai.github.io/stickman-video-director/\" target=\"_blank\" rel=\"noopener\">https://doorlessai.github.io/stickman-video-director/<\/a> ｜ 技能入口 <a href=\"https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md\" target=\"_blank\" rel=\"noopener\">https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md<\/a><\/p>",
+      "content_text": "是什么 ：一个 MIT 开源、免费的 AI Agent Skill（ directing-stickman-videos ），适配 Claude Code、OpenAI Codex、Cursor、OpenCode、Antigravity 等能读写文件并执行命令的编程 Agent。给一段主题、笔记、文章或链接，它就能在本地产出一条配音、字幕、音效齐全的 2D 火柴人 / 白板手绘动画 MP4，面向无脸 YouTube、Shorts、TikTok。 两套引擎 引擎 风格 做法 Model Engine（A1–A10） 经典黑白、现代波普、史前洞穴、温馨叙事、历史卡通、琥珀黑色电影、1930s 橡皮管、吉卜力水粉、体素沙盒、纸质定格 先用文本/生图模型出分镜和画面提示词，再逐镜头生成片段后剪辑 Code Engine（B1–B10） 极简线稿（Casually Explained 风格）、彩色手绘、复古 CRT 电视、生存惊悚、头像讲解、梗图故事、像素剧场、希腊神话、白板逐笔手绘、日常切片 Agent 写 Python/Canvas 程序化动画代码，本地 ffmpeg 直接渲染 1080p 成片 Code Engine 的 B3 复古 CRT、B7 像素剧场、B9 白板手绘 三种风格纯代码逐帧绘制， 零图像/视频生成 API 调用 。 内置能力 20 种视觉风格，原生支持 16:9 长视频与 9:16 竖屏短视频 自带 890+ 条已授权音频（774 个音效/转场、31 首配乐、85 个过场短音） 自带 storytelling 心理学套路：3 秒钩子、视觉隐喻、反应镜头与喜剧停顿 20 秒有声预览关卡：先出脚本/分镜并渲染 20 秒试看，确认节奏与风格后再生成长片 发布套件：一次生成缩略图、标题、简介、置顶评论，支持跨风格混搭（如 B8 画面配 B7 像素缩略图） 数据：★ 13,687 / fork 2,246 / MIT / 主力 Python，创建于 2026-08-03、最近更新 2026-12-24，仓库约 1GB、3,529 个文件，内置 llms.txt 与中文 CHANGELOG 怎么用 npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos # 或对 Agent 说：Install https://github.com/doorlessai/stickman-video-director and read SKILL.md 之后按风格发一条提示词即可，例如： Use Code Engine (B) to turn the following topic or article into an engaging stickman video: [粘贴文章/链接/选题] Requirements: 16:9 landscape, 8 minutes, style B1 \"Minimal Line Art,\" with voiceover, captions, and sound effects. First check local image generation and rendering tools. Then give me a full script and a 20-second voiced preview; after I approve both, prepare assets, write code, and render the full video locally. 成本与边界 ：技能本身免费可商用、零遥测、本地运行（需 Python 3、Node.js、ffmpeg）；成本来自所选 Agent 订阅与第三方生图/配音 API（Gemini、ElevenLabs 等）或 Model Engine 的视频平台额度；无需高配 GPU，也能免编程使用。作者同期还开源了 3D/WebGL 模板引擎 doorlessai/explainer-video （100 个确定性模板，同样零 API 成本）。 链接 ：仓库 https://github.com/doorlessai/stickman-video-director ｜ 展示页 https://doorlessai.github.io/stickman-video-director/ ｜ 技能入口 https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md"
+    },
     {
       "id": "pubmed-search-skill",
       "title": "PubMed检索技能",

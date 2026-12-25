@@ -1,4 +1,9 @@
 {
+  "可视化讲解": {
+    "slug": "visual-explainer",
+    "count": 3,
+    "latest": "2026-12-25"
+  },
   "科研工具": {
     "slug": "research-tools",
     "count": 8,
@@ -7,11 +12,6 @@
   "前端动效": {
     "slug": "frontend-motion",
     "count": 1,
-    "latest": "2026-12-23"
-  },
-  "可视化讲解": {
-    "slug": "visual-explainer",
-    "count": 2,
     "latest": "2026-12-23"
   },
   "AI 工程": {
