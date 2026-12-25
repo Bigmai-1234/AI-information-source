@@ -1,12 +1,12 @@
 {
+  "短剧": {
+    "slug": "drama",
+    "count": 2,
+    "latest": "2026-12-25"
+  },
   "AI 工程": {
     "slug": "ai-engineering",
     "count": 4,
-    "latest": "2026-12-25"
-  },
-  "提示词素材": {
-    "slug": "prompt-library",
-    "count": 1,
     "latest": "2026-12-25"
   },
   "可视化讲解": {

@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T10:12:20+08:00",
+  "updated_at": "2026-12-25T11:22:28+08:00",
   "wikis": [
+    {
+      "id": "ai-pose-character-atlas",
+      "title": "AI角色四合一参考库",
+      "category": "短剧",
+      "category_slug": "drama",
+      "summary": "POSE & CHARACTER Atlas：7,162 条 AI 角色参考数据——1,000 张原创角色卡（三视图+服装拆解）、1,439 姿势与深度图、3,224 套服装、1,499 张 CC0 人像发型，支持角色配方与在线生图。",
+      "capture": "summary",
+      "source": {
+        "platform": "网站",
+        "author": "Anhao",
+        "url": "https://ai-pose-gallery.anhao.app/characters",
+        "published_at": "2026-10-27"
+      },
+      "tags": [
+        "角色参考",
+        "三视图",
+        "姿势参考",
+        "服装参考",
+        "短剧",
+        "角色卡",
+        "在线合成"
+      ],
+      "image": "wikis/drama/ai-pose-character-atlas/cover.jpg",
+      "image_alt": "POSE & CHARACTER Atlas 封面",
+      "wiki": "wikis/drama/ai-pose-character-atlas/README.md",
+      "archived_at": "2026-12-25T11:21:00+08:00"
+    },
     {
       "id": "minimax-h3-fl2va-workflow",
       "title": "MiniMaxH3视频工作流",
@@ -31,8 +58,8 @@
     {
       "id": "drama-heroine-face-prompts",
       "title": "短剧女主脸与色系提示词",
-      "category": "提示词素材",
-      "category_slug": "prompt-library",
+      "category": "短剧",
+      "category_slug": "drama",
       "summary": "12 条短剧女主人像提示词：6 款定妆脸（白月光/朱砂痣/金丝雀/野玫瑰/黑莲花/白莲花）+ 6 款色系机位氛围（墨绿/深酒红/深青蓝/银白/暖棕红/紫灰），原文完整抄录，两组可自由组合。",
       "capture": "copy",
       "source": {
@@ -53,7 +80,7 @@
       ],
       "image": "",
       "image_alt": "",
-      "wiki": "wikis/prompt-library/drama-heroine-face-prompts/README.md",
+      "wiki": "wikis/drama/drama-heroine-face-prompts/README.md",
       "archived_at": "2026-12-25T10:07:00+08:00"
     },
     {

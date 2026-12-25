@@ -1,6 +1,6 @@
 ---
 title: 短剧女主脸与色系提示词
-category: 提示词素材
+category: 短剧
 source: 
 author: 用户提供
 archived: 2026-12-25T10:07:00+08:00
