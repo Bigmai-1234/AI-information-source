@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T10:01:58+08:00",
+  "updated_at": "2026-12-25T10:08:00+08:00",
   "wikis": [
     {
       "id": "drama-heroine-face-prompts",
-      "title": "短剧六款女主脸提示词",
+      "title": "短剧女主脸与色系提示词",
       "category": "提示词素材",
       "category_slug": "prompt-library",
-      "summary": "六款华语短剧女主定妆脸文生图提示词：白月光、朱砂痣、金丝雀、野玫瑰、黑莲花、白莲花，共用 9:16 深炭灰棚拍模板，原文完整抄录。",
+      "summary": "12 条短剧女主人像提示词：6 款定妆脸（白月光/朱砂痣/金丝雀/野玫瑰/黑莲花/白莲花）+ 6 款色系机位氛围（墨绿/深酒红/深青蓝/银白/暖棕红/紫灰），原文完整抄录，两组可自由组合。",
       "capture": "copy",
       "source": {
         "platform": "文字素材",
@@ -19,12 +19,15 @@
         "提示词",
         "人像",
         "短剧",
-        "人设定妆"
+        "人设定妆",
+        "色系",
+        "机位",
+        "东方幻想"
       ],
       "image": "",
       "image_alt": "",
       "wiki": "wikis/prompt-library/drama-heroine-face-prompts/README.md",
-      "archived_at": "2026-12-25T10:01:00+08:00"
+      "archived_at": "2026-12-25T10:07:00+08:00"
     },
     {
       "id": "stickman-video-director",
